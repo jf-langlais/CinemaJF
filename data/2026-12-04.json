@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "dateLabel": "2026-12-04",
   "displayDate": "2026-12-04",
-  "generatedAt": "2026-11-28T05:27-05:00",
-  "updatedLabel": "05 h 27",
+  "generatedAt": "2026-11-28T13:57-05:00",
+  "updatedLabel": "13 h 57",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -43,5 +43,65 @@
       "source": "https://www.cinemacartier.com/"
     }
   ],
-  "movies": []
+  "movies": [
+    {
+      "title": "Spider-Man : Un jour nouveau",
+      "original": "Spider-Man: Brand New Day",
+      "translation": "Spider-Man : Un jour nouveau",
+      "runtime": "2 h 30",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/spider-man-brand-new-day.jpg",
+      "imdbRating": 7.9,
+      "imdbUrl": "https://www.imdb.com/title/tt22084616/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "ScreenX",
+          "times": [
+            "12:15",
+            "15:40",
+            "19:00",
+            "22:15"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ô violente nuit 2",
+      "original": "Violent Night 2",
+      "translation": "Ô violente nuit 2",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/violent-night-2.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt32432428/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "UltraAVX",
+          "times": [
+            "13:30",
+            "16:20",
+            "19:10",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · Dolby Atmos",
+          "times": [
+            "13:30",
+            "16:05",
+            "19:10",
+            "21:45"
+          ]
+        }
+      ]
+    }
+  ]
 }
