@@ -2,8 +2,8 @@
   "date": "2026-12-06",
   "dateLabel": "2026-12-06",
   "displayDate": "2026-12-06",
-  "generatedAt": "2026-11-30T03:35-05:00",
-  "updatedLabel": "03 h 35",
+  "generatedAt": "2026-11-30T17:36-05:00",
+  "updatedLabel": "17 h 36",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -56,6 +56,22 @@
       "imdbUrl": "https://www.imdb.com/title/tt43693579/",
       "showings": [
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "16:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "16:30"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VOA",
           "format": "Standard",
@@ -85,11 +101,43 @@
       "imdbUrl": "https://www.imdb.com/title/tt11448176/",
       "showings": [
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "13:30"
+          ]
+        },
+        {
           "cinema": "cineplex-beauport",
           "lang": "VOA",
           "format": "Standard",
           "times": [
             "13:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spider-Man : Un jour nouveau",
+      "original": "Spider-Man: Brand New Day",
+      "translation": "Spider-Man : Un jour nouveau",
+      "runtime": "2 h 30",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/spider-man-brand-new-day.jpg",
+      "imdbRating": 7.9,
+      "imdbUrl": "https://www.imdb.com/title/tt22084616/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "ScreenX",
+          "times": [
+            "12:00",
+            "15:10",
+            "18:30",
+            "21:50"
           ]
         }
       ]
@@ -105,6 +153,17 @@
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt32432428/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "UltraAVX",
+          "times": [
+            "13:30",
+            "16:20",
+            "19:10",
+            "22:00"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",
