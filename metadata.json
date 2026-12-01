@@ -63,7 +63,7 @@
     "poster": "posters/andre-rieu-s-2026-christmas-concert-let-it-snow.jpg",
     "posterChecked": "2026-11-26",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "arthur christmas": {
@@ -101,7 +101,7 @@
     "poster": "posters/ballet-the-nutcracker.jpg",
     "posterChecked": "2026-11-27",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "beware boiuna": {
@@ -306,11 +306,11 @@
     "imdbMatchScore": 1.08,
     "imdbRating": 7.2,
     "imdbUrl": "https://www.imdb.com/title/tt38773219/",
-    "imdbVotes": 16636,
+    "imdbVotes": 17956,
     "poster": "posters/ebenezer.jpg",
     "posterChecked": "2026-11-06",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "faites du bruit pour jesus": {
@@ -348,13 +348,13 @@
   },
   "focker in law": {
     "imdbMatchScore": 1.08,
-    "imdbRating": 6.2,
+    "imdbRating": 6.3,
     "imdbUrl": "https://www.imdb.com/title/tt34966140/",
-    "imdbVotes": 2736,
+    "imdbVotes": 4746,
     "poster": "posters/focker-in-law.jpg",
     "posterChecked": "2026-11-19",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "forgotten island": {
@@ -397,54 +397,54 @@
     "imdbMatchScore": 1.08,
     "imdbRating": 7.3,
     "imdbUrl": "https://www.imdb.com/title/tt40202639/",
-    "imdbVotes": 82,
+    "imdbVotes": 83,
     "poster": "posters/hantee.jpg",
     "posterChecked": "2026-10-07",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "heart of the beast": {
     "imdbRating": 7.1,
     "imdbUrl": "https://www.imdb.com/title/tt7526136/",
-    "imdbVotes": 69782,
+    "imdbVotes": 71606,
     "poster": "posters/heart-of-the-beast.jpg",
     "posterChecked": "2026-10-03",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "hexed": {
     "imdbMatchScore": 1.08,
     "imdbRating": 6.7,
     "imdbUrl": "https://www.imdb.com/title/tt38077943/",
-    "imdbVotes": 1886,
+    "imdbVotes": 3118,
     "poster": "posters/hexed.jpg",
     "posterChecked": "2026-11-18",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "how to rob a bank": {
     "imdbMatchScore": 1.08,
     "imdbRating": 6.5,
     "imdbUrl": "https://www.imdb.com/title/tt35866986/",
-    "imdbVotes": 5700,
+    "imdbVotes": 5852,
     "poster": "posters/how-to-rob-a-bank.jpg",
     "posterChecked": "2026-11-04",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "i play rocky": {
     "imdbMatchScore": 1.08,
     "imdbRating": 8.2,
     "imdbUrl": "https://www.imdb.com/title/tt11995650/",
-    "imdbVotes": 13685,
+    "imdbVotes": 15247,
     "poster": "posters/i-play-rocky.jpg",
     "posterChecked": "2026-11-13",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "insidious out of the further": {
@@ -522,7 +522,7 @@
     "poster": "posters/la-meilleure-facon-c-est-par-accident.jpg",
     "posterChecked": "2026-10-03",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "la place": {
@@ -602,11 +602,11 @@
     "imdbMatchScore": 0.955,
     "imdbRating": 7.6,
     "imdbUrl": "https://www.imdb.com/title/tt37118301/",
-    "imdbVotes": 3109,
+    "imdbVotes": 3341,
     "poster": "posters/minotavr.jpg",
     "posterChecked": "2026-11-26",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "monster mia": {
@@ -627,7 +627,7 @@
     "poster": "posters/murmures.jpg",
     "posterChecked": "2026-11-05",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "murmures d arbres": {
@@ -688,6 +688,17 @@
     "poster": "",
     "posterChecked": "2026-11-21",
     "posterSource": "missing"
+  },
+  "opera samson et dalila": {
+    "imdbMatchScore": 0.842,
+    "imdbRating": 6.4,
+    "imdbUrl": "https://www.imdb.com/title/tt0204610/",
+    "imdbVotes": 33,
+    "poster": "posters/opera-samson-et-dalila.jpg",
+    "posterChecked": "2026-12-01",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-01",
+    "ratingSource": "official-dataset-v1"
   },
   "other mommy": {
     "imdbMatchScore": 1.08,
@@ -838,13 +849,13 @@
   },
   "santa claude": {
     "imdbMatchScore": 1.08,
-    "imdbRating": 6.0,
+    "imdbRating": 5.8,
     "imdbUrl": "https://www.imdb.com/title/tt45979221/",
-    "imdbVotes": 6,
+    "imdbVotes": 14,
     "poster": "posters/santa-claude.jpg",
     "posterChecked": "2026-11-13",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "scoob": {
@@ -906,11 +917,11 @@
   "spider man brand new day": {
     "imdbRating": 7.9,
     "imdbUrl": "https://www.imdb.com/title/tt22084616/",
-    "imdbVotes": 399077,
+    "imdbVotes": 403044,
     "poster": "posters/spider-man-brand-new-day.jpg",
     "posterChecked": "2026-10-03",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "stray kids world tour run it live viewing": {
@@ -946,11 +957,11 @@
     "imdbMatchScore": 1.08,
     "imdbRating": 6.5,
     "imdbUrl": "https://www.imdb.com/title/tt2321555/",
-    "imdbVotes": 2431,
+    "imdbVotes": 2528,
     "poster": "posters/the-cat-in-the-hat.jpg",
     "posterChecked": "2026-10-30",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "the devils": {
@@ -988,13 +999,13 @@
   },
   "the hunger games sunrise on the reaping": {
     "imdbMatchScore": 1.08,
-    "imdbRating": 7.5,
+    "imdbRating": 7.4,
     "imdbUrl": "https://www.imdb.com/title/tt32558705/",
-    "imdbVotes": 41130,
+    "imdbVotes": 47806,
     "poster": "posters/the-hunger-games-sunrise-on-the-reaping.jpg",
     "posterChecked": "2026-11-11",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "the hunger games the ballad of songbirds snakes": {
@@ -1207,7 +1218,7 @@
     "poster": "posters/violent-night-2.jpg",
     "posterChecked": "2026-11-27",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "whalefall": {
@@ -1246,22 +1257,22 @@
     "imdbMatchScore": 1.08,
     "imdbRating": 8.1,
     "imdbUrl": "https://www.imdb.com/title/tt15799564/",
-    "imdbVotes": 29678,
+    "imdbVotes": 30978,
     "poster": "posters/wild-horse-nine.jpg",
     "posterChecked": "2026-11-04",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "wildwood": {
     "imdbMatchScore": 1.08,
     "imdbRating": 8.6,
     "imdbUrl": "https://www.imdb.com/title/tt2056785/",
-    "imdbVotes": 35067,
+    "imdbVotes": 35645,
     "poster": "posters/wildwood.jpg",
     "posterChecked": "2026-10-21",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   },
   "wildwood la contree malefique": {
@@ -1278,11 +1289,11 @@
     "imdbMatchScore": 1.08,
     "imdbRating": 8.8,
     "imdbUrl": "https://www.imdb.com/title/tt45368240/",
-    "imdbVotes": 56405,
+    "imdbVotes": 63572,
     "poster": "posters/you-can-see-everything.jpg",
     "posterChecked": "2026-10-07",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-30",
+    "ratingChecked": "2026-12-01",
     "ratingSource": "official-dataset-v1"
   }
 }
