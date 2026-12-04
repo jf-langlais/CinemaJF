@@ -2,8 +2,8 @@
   "date": "2026-12-05",
   "dateLabel": "2026-12-05",
   "displayDate": "2026-12-05",
-  "generatedAt": "2026-12-04T03:38-05:00",
-  "updatedLabel": "03 h 38",
+  "generatedAt": "2026-12-04T12:58-05:00",
+  "updatedLabel": "12 h 58",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -115,6 +115,27 @@
             "16:10",
             "19:05",
             "21:55"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dr. Seuss' The Grinch",
+      "original": "Dr. Seuss' The Grinch",
+      "translation": "",
+      "runtime": "1 h 26",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/dr-seuss-the-grinch.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "11:00"
           ]
         }
       ]
@@ -781,6 +802,14 @@
       "imdbRating": 6.4,
       "imdbUrl": "https://www.imdb.com/title/tt2709692/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:00"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",

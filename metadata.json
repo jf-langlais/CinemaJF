@@ -302,6 +302,13 @@
     "ratingChecked": "2026-11-23",
     "ratingSource": "official-dataset-v1"
   },
+  "dr seuss the grinch": {
+    "imdbRating": null,
+    "imdbUrl": "",
+    "poster": "posters/dr-seuss-the-grinch.jpg",
+    "posterChecked": "2026-12-04",
+    "posterSource": "local-cache"
+  },
   "dune part one": {
     "imdbMatchScore": 0.8,
     "imdbRating": 7.1,
