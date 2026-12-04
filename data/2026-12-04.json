@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "dateLabel": "2026-12-04",
   "displayDate": "2026-12-04",
-  "generatedAt": "2026-12-03T08:26-05:00",
-  "updatedLabel": "08 h 26",
+  "generatedAt": "2026-12-04T03:38-05:00",
+  "updatedLabel": "03 h 38",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -71,7 +71,7 @@
       "translation": "",
       "runtime": "",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/behemoth.jpg",
       "imdbRating": 7.1,
       "imdbUrl": "https://www.imdb.com/title/tt36415529/",
@@ -178,7 +178,7 @@
       "translation": "",
       "runtime": "1 h 51",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/elsinore.jpg",
       "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt37363222/",
@@ -268,6 +268,23 @@
             "15:55",
             "18:40",
             "21:50"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "19:00"
           ]
         }
       ]
@@ -368,6 +385,17 @@
             "10:50",
             "21:40"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "14:50",
+            "19:10",
+            "21:20"
+          ]
         }
       ]
     },
@@ -418,7 +446,7 @@
       "translation": "",
       "runtime": "2 h 00",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/josephine.jpg",
       "imdbRating": 8.0,
       "imdbUrl": "https://www.imdb.com/title/tt32321285/",
@@ -487,6 +515,29 @@
       ]
     },
     {
+      "title": "Murmures",
+      "original": "Murmures",
+      "translation": "",
+      "runtime": "1 h 20",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/murmures.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt47737481/",
+      "showings": [
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "15:00",
+            "15:10",
+            "17:10"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Santa Claude",
       "original": "Santa Claude",
       "translation": "",
@@ -541,6 +592,17 @@
             "16:05",
             "18:50",
             "21:25"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "15:00",
+            "19:00",
+            "21:10"
           ]
         }
       ]
@@ -844,6 +906,24 @@
           "times": [
             "21:30"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:30",
+            "21:00"
+          ]
         }
       ]
     },
@@ -903,6 +983,17 @@
             "16:20",
             "19:10",
             "21:45"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "16:40",
+            "18:50",
+            "21:30"
           ]
         }
       ]

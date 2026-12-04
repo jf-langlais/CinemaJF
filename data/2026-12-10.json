@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-10",
+  "dateLabel": "2026-12-10",
+  "displayDate": "2026-12-10",
+  "generatedAt": "2026-12-04T03:38-05:00",
+  "updatedLabel": "03 h 38",
+  "location": "Québec, QC",
+  "cinemas": [
+    {
+      "id": "cineplex-sainte-foy",
+      "name": "Cineplex Ste-Foy",
+      "short": "Cineplex Ste-Foy",
+      "source": "https://www.cineplex.com/theatre/cinema-cineplex-odeon-saintefoy?openTM=true"
+    },
+    {
+      "id": "cineplex-beauport",
+      "name": "Cineplex Beauport",
+      "short": "Cineplex Beauport",
+      "source": "https://www.cineplex.com/fr/theatre/Cinema-Cineplex-Odeon-Beauport"
+    },
+    {
+      "id": "cineplex-imax",
+      "name": "Cineplex IMAX",
+      "short": "Cineplex IMAX",
+      "source": "https://www.cineplex.com/fr/theatre/cinema-cineplex-imax-aux-galeries-de-la-capitale"
+    },
+    {
+      "id": "clap-ste-foy",
+      "name": "Le Clap Place Sainte-Foy",
+      "short": "Clap Ste-Foy",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "clap-loretteville",
+      "name": "Le Clap Loretteville",
+      "short": "Clap Loretteville",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "cinema-cartier",
+      "name": "Cinéma Cartier",
+      "short": "Cinéma Cartier",
+      "source": "https://www.cinemacartier.com/"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Autofiction",
+      "original": "Amarga Navidad",
+      "translation": "Autofiction",
+      "runtime": "1 h 51",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/amarga-navidad.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VO",
+          "format": "Standard",
+          "times": [
+            "10:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Behemoth!",
+      "original": "Behemoth!",
+      "translation": "",
+      "runtime": "",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/behemoth.jpg",
+      "imdbRating": 7.1,
+      "imdbUrl": "https://www.imdb.com/title/tt36415529/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "13:10",
+            "16:10",
+            "19:05",
+            "21:55"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dune: Part One",
+      "original": "Dune: Part One",
+      "translation": "",
+      "runtime": "2 h 35",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/dune-part-one.jpg",
+      "imdbRating": 7.1,
+      "imdbUrl": "https://www.imdb.com/title/tt0892255/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "21:15"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ebenezer",
+      "original": "Ebenezer",
+      "translation": "",
+      "runtime": "1 h 56",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/ebenezer.jpg",
+      "imdbRating": 7.2,
+      "imdbUrl": "https://www.imdb.com/title/tt38773219/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "16:10"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "16:10",
+            "19:05"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "La nouvelle Belle-Famille",
+      "original": "Focker-in-Law",
+      "translation": "La nouvelle Belle-Famille",
+      "runtime": "1 h 45",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/focker-in-law.jpg",
+      "imdbRating": 6.3,
+      "imdbUrl": "https://www.imdb.com/title/tt34966140/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "14:20",
+            "19:15"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "16:45",
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:15",
+            "15:55",
+            "18:40",
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "19:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hexe: Le royaume de la magie",
+      "original": "Hexed",
+      "translation": "Hexe: Le royaume de la magie",
+      "runtime": "1 h 49",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/hexed.jpg",
+      "imdbRating": 6.6,
+      "imdbUrl": "https://www.imdb.com/title/tt38077943/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:30",
+            "16:05",
+            "18:45",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "16:15",
+            "19:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "14:50",
+            "19:10",
+            "21:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Moi, Rocky",
+      "original": "I Play Rocky",
+      "translation": "Moi, Rocky",
+      "runtime": "2 h 08",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/i-play-rocky.jpg",
+      "imdbRating": 8.2,
+      "imdbUrl": "https://www.imdb.com/title/tt11995650/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "15:45"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "18:40"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Josephine",
+      "original": "Josephine",
+      "translation": "",
+      "runtime": "2 h 00",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/josephine.jpg",
+      "imdbRating": 8.0,
+      "imdbUrl": "https://www.imdb.com/title/tt32321285/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "13:25",
+            "19:05"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Les rayons et les ombres",
+      "original": "Les rayons et les ombres",
+      "translation": "",
+      "runtime": "3 h 15",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/les-rayons-et-les-ombres.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "12:45",
+            "19:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Minotaure",
+      "original": "Minotavr",
+      "translation": "Minotaure",
+      "runtime": "2 h 15",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/minotavr.jpg",
+      "imdbRating": 7.6,
+      "imdbUrl": "https://www.imdb.com/title/tt37118301/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "16:15"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Murmures",
+      "original": "Murmures",
+      "translation": "",
+      "runtime": "1 h 20",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/murmures.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt47737481/",
+      "showings": [
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "15:00",
+            "15:10",
+            "17:10"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Santa Claude",
+      "original": "Santa Claude",
+      "translation": "",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/santa-claude.jpg",
+      "imdbRating": 5.0,
+      "imdbUrl": "https://www.imdb.com/title/tt45979221/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:50",
+            "13:40",
+            "16:20",
+            "19:00",
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "15:40",
+            "18:50",
+            "21:25"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "15:00",
+            "19:00",
+            "21:10"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Si tu penses bien",
+      "original": "Si tu penses bien",
+      "translation": "",
+      "runtime": "1 h 34",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/si-tu-penses-bien.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "12:55",
+            "16:45"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hunger Games: Lever de soleil sur la moisson",
+      "original": "The Hunger Games: Sunrise on the Reaping",
+      "translation": "Hunger Games: Lever de soleil sur la moisson",
+      "runtime": "2 h 38",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "imdbRating": 7.4,
+      "imdbUrl": "https://www.imdb.com/title/tt32558705/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "15:10",
+            "18:35",
+            "21:25"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "11:00"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Dolby Atmos",
+          "times": [
+            "14:30",
+            "18:05",
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "16:00",
+            "19:30"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "13:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:30"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Dolby Atmos",
+          "times": [
+            "16:30",
+            "20:00"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:30",
+            "21:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Villeneuve: L'ascension d'une légende",
+      "original": "Villeneuve: L'ascension d'une légende",
+      "translation": "",
+      "runtime": "1 h 42",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/villeneuve-l-ascension-d-une-legende.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:20",
+            "16:00",
+            "18:50",
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:10",
+            "15:50",
+            "19:10",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "16:40",
+            "18:50",
+            "21:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ô violente nuit 2",
+      "original": "Violent Night 2",
+      "translation": "Ô violente nuit 2",
+      "runtime": "1 h 50",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/violent-night-2.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt32432428/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "13:05",
+            "18:40"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:20",
+            "16:20",
+            "19:15",
+            "21:55"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vous pouvez tout voir",
+      "original": "You Can See Everything",
+      "translation": "Vous pouvez tout voir",
+      "runtime": "2 h 54",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/you-can-see-everything.jpg",
+      "imdbRating": 8.8,
+      "imdbUrl": "https://www.imdb.com/title/tt45368240/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "21:15"
+          ]
+        }
+      ]
+    }
+  ]
+}
