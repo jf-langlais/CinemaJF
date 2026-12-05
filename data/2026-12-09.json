@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "dateLabel": "2026-12-09",
   "displayDate": "2026-12-09",
-  "generatedAt": "2026-12-04T19:58-05:00",
-  "updatedLabel": "19 h 58",
+  "generatedAt": "2026-12-05T04:05-05:00",
+  "updatedLabel": "04 h 05",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -515,7 +515,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/la-meilleure-facon-c-est-par-accident.jpg",
-      "imdbRating": 7.4,
+      "imdbRating": 7.3,
       "imdbUrl": "https://www.imdb.com/title/tt42353729/",
       "showings": [
         {
@@ -704,7 +704,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/spider-man-brand-new-day.jpg",
-      "imdbRating": 7.9,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt22084616/",
       "showings": [
         {
@@ -804,17 +804,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "12:15"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "12:15"
+            "18:25"
           ]
         },
         {
@@ -867,18 +867,18 @@
         },
         {
           "cinema": "cineplex-imax",
-          "lang": "VOA",
-          "format": "IMAX",
-          "times": [
-            "19:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-imax",
           "lang": "VF",
           "format": "IMAX",
           "times": [
             "16:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "19:30"
           ]
         },
         {
@@ -1047,7 +1047,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/violent-night-2.jpg",
-      "imdbRating": null,
+      "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt32432428/",
       "showings": [
         {
@@ -1143,7 +1143,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/you-can-see-everything.jpg",
-      "imdbRating": 8.8,
+      "imdbRating": 8.7,
       "imdbUrl": "https://www.imdb.com/title/tt45368240/",
       "showings": [
         {
