@@ -2,8 +2,8 @@
   "date": "2026-12-06",
   "dateLabel": "2026-12-06",
   "displayDate": "2026-12-06",
-  "generatedAt": "2026-12-04T12:58-05:00",
-  "updatedLabel": "12 h 58",
+  "generatedAt": "2026-12-04T19:58-05:00",
+  "updatedLabel": "19 h 58",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -150,6 +150,17 @@
       "imdbRating": 7.1,
       "imdbUrl": "https://www.imdb.com/title/tt36415529/",
       "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "15:20",
+            "18:50",
+            "21:35"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VOA",
@@ -512,7 +523,9 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
+            "12:35",
             "15:25",
+            "18:25",
             "21:05"
           ]
         },
@@ -819,17 +832,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "12:15"
+            "18:25"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "12:15"
           ]
         },
         {
@@ -883,19 +896,19 @@
         },
         {
           "cinema": "cineplex-imax",
-          "lang": "VF",
-          "format": "IMAX",
-          "times": [
-            "16:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-imax",
           "lang": "VOA",
           "format": "IMAX",
           "times": [
             "12:30",
             "19:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "16:00"
           ]
         },
         {
