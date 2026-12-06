@@ -610,9 +610,9 @@
   "le lac des cygnes le ballet de l opera de paris": {
     "imdbRating": null,
     "imdbUrl": "",
-    "poster": "",
+    "poster": "posters/le-lac-des-cygnes-le-ballet-de-l-opera-de-paris.jpg",
     "posterChecked": "2026-12-06",
-    "posterSource": "missing"
+    "posterSource": "local-cache"
   },
   "les aventuriers voyageurs danemark et les iles feroe": {
     "imdbRating": null,
