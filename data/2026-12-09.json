@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "dateLabel": "2026-12-09",
   "displayDate": "2026-12-09",
-  "generatedAt": "2026-12-05T19:05-05:00",
-  "updatedLabel": "19 h 05",
+  "generatedAt": "2026-12-06T02:33-05:00",
+  "updatedLabel": "02 h 33",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -71,7 +71,7 @@
       "translation": "",
       "runtime": "2 h 45",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/andre-rieu-s-2026-christmas-concert-let-it-snow.jpg",
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt43693579/",
@@ -310,19 +310,19 @@
         },
         {
           "cinema": "cinema-cartier",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:10"
-          ]
-        },
-        {
-          "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "13:00",
             "19:00"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:10"
           ]
         }
       ]
@@ -490,9 +490,7 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:55",
             "15:40",
-            "18:25",
             "21:05"
           ]
         },
@@ -596,6 +594,29 @@
       ]
     },
     {
+      "title": "Paper Tiger",
+      "original": "Paper Tiger",
+      "translation": "",
+      "runtime": "1 h 55",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/paper-tiger.jpg",
+      "imdbRating": 7.0,
+      "imdbUrl": "https://www.imdb.com/title/tt34385689/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "13:20",
+            "16:00",
+            "21:35"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Santa Claude",
       "original": "Santa Claude",
       "translation": "",
@@ -603,7 +624,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/santa-claude.jpg",
-      "imdbRating": 5.0,
+      "imdbRating": 5.3,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
@@ -804,17 +825,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "12:15"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "12:15"
+            "18:25"
           ]
         },
         {
@@ -1047,7 +1068,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/violent-night-2.jpg",
-      "imdbRating": 6.2,
+      "imdbRating": 6.4,
       "imdbUrl": "https://www.imdb.com/title/tt32432428/",
       "showings": [
         {
