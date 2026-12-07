@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "dateLabel": "2026-12-07",
   "displayDate": "2026-12-07",
-  "generatedAt": "2026-12-07T03:11-05:00",
-  "updatedLabel": "03 h 11",
+  "generatedAt": "2026-12-07T16:54-05:00",
+  "updatedLabel": "16 h 54",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -45,27 +45,6 @@
   ],
   "movies": [
     {
-      "title": "Autofiction",
-      "original": "Amarga Navidad",
-      "translation": "Autofiction",
-      "runtime": "1 h 51",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/amarga-navidad.jpg",
-      "imdbRating": null,
-      "imdbUrl": "",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VO",
-          "format": "Standard",
-          "times": [
-            "10:20"
-          ]
-        }
-      ]
-    },
-    {
       "title": "Behemoth!",
       "original": "Behemoth!",
       "translation": "",
@@ -81,7 +60,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "13:05",
             "16:05",
             "18:50",
             "21:35"
@@ -92,9 +70,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "10:20",
-            "13:10",
-            "16:10",
             "19:05",
             "21:55"
           ]
@@ -102,9 +77,9 @@
       ]
     },
     {
-      "title": "Dune: Part One",
+      "title": "Dune: Première partie",
       "original": "Dune: Part One",
-      "translation": "",
+      "translation": "Dune: Première partie",
       "runtime": "2 h 35",
       "genre": "",
       "badge": "",
@@ -113,20 +88,20 @@
       "imdbUrl": "https://www.imdb.com/title/tt0892255/",
       "showings": [
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:20"
-          ]
-        },
-        {
           "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "12:40",
             "21:15"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:20"
           ]
         }
       ]
@@ -147,8 +122,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:55",
-            "15:55",
             "19:25",
             "22:05"
           ]
@@ -158,18 +131,9 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:40",
             "16:25",
             "19:05",
             "21:40"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "16:10"
           ]
         },
         {
@@ -199,8 +163,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:10",
-            "15:00",
             "18:35",
             "21:15"
           ]
@@ -223,8 +185,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:30",
-            "16:15",
             "19:10",
             "22:00"
           ]
@@ -234,8 +194,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:35",
-            "15:50",
             "18:55",
             "21:55"
           ]
@@ -249,24 +207,6 @@
             "16:25",
             "19:15",
             "21:40"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "14:20",
-            "19:15"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "16:45",
-            "21:50"
           ]
         },
         {
@@ -288,6 +228,22 @@
             "13:00",
             "19:00"
           ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "19:15"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:50"
+          ]
         }
       ]
     },
@@ -305,67 +261,10 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "12:30",
-            "15:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "19:20",
             "22:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "12:05",
-            "14:50"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "3D",
-          "times": [
-            "18:40",
-            "21:20"
-          ]
-        },
-        {
-          "cinema": "cineplex-beauport",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "13:00",
-            "15:35"
-          ]
-        },
-        {
-          "cinema": "cineplex-beauport",
-          "lang": "VF",
-          "format": "3D",
-          "times": [
-            "18:35",
-            "21:10"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:40",
-            "13:30",
-            "16:05",
-            "18:45",
-            "21:45"
           ]
         },
         {
@@ -395,6 +294,41 @@
             "14:50",
             "19:10"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "17:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "18:40",
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:35",
+            "21:10"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "18:45",
+            "21:45"
+          ]
         }
       ]
     },
@@ -414,19 +348,9 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:15",
             "16:10",
             "18:55",
             "21:45"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "15:45"
           ]
         },
         {
@@ -456,6 +380,7 @@
           "format": "Standard",
           "times": [
             "15:40",
+            "18:25",
             "21:05"
           ]
         },
@@ -464,7 +389,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "13:25",
             "19:05"
           ]
         }
@@ -486,31 +410,7 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:20",
-            "12:45",
             "19:30"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Minotaure",
-      "original": "Minotavr",
-      "translation": "Minotaure",
-      "runtime": "2 h 15",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/minotavr.jpg",
-      "imdbRating": 7.6,
-      "imdbUrl": "https://www.imdb.com/title/tt37118301/",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:20",
-            "16:15"
           ]
         }
       ]
@@ -554,8 +454,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "13:20",
-            "16:00",
             "21:35"
           ]
         }
@@ -573,17 +471,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "12:40",
-            "16:00",
-            "19:00",
-            "21:45"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VOF",
           "format": "Standard",
@@ -592,18 +479,6 @@
             "16:20",
             "19:00",
             "21:30"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:50",
-            "13:40",
-            "16:20",
-            "19:00",
-            "21:50"
           ]
         },
         {
@@ -625,6 +500,24 @@
             "12:50",
             "15:00",
             "19:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "19:00",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "19:00",
+            "21:50"
           ]
         }
       ]
@@ -648,16 +541,6 @@
             "19:25",
             "21:35"
           ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "12:55",
-            "16:45"
-          ]
         }
       ]
     },
@@ -673,16 +556,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt22084616/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "ScreenX",
-          "times": [
-            "15:10",
-            "18:30",
-            "21:50"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -690,6 +563,15 @@
             "13:50",
             "18:20",
             "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "ScreenX",
+          "times": [
+            "18:30",
+            "21:50"
           ]
         }
       ]
@@ -710,7 +592,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:35",
             "16:15"
           ]
         }
@@ -728,62 +609,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt32558705/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "13:00",
-            "16:25",
-            "20:05"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "3D",
-          "times": [
-            "12:00",
-            "15:25",
-            "18:50",
-            "22:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "12:25",
-            "15:20",
-            "16:05",
-            "21:40"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "3D",
-          "times": [
-            "19:45"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "12:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:25"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -797,7 +622,6 @@
           "lang": "VF",
           "format": "3D",
           "times": [
-            "13:30",
             "17:00",
             "20:30"
           ]
@@ -807,7 +631,6 @@
           "lang": "VF",
           "format": "UltraAVX · Dolby Atmos",
           "times": [
-            "12:45",
             "18:30"
           ]
         },
@@ -816,7 +639,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "13:10",
             "14:00",
             "16:30",
             "20:00"
@@ -845,34 +667,6 @@
           "format": "IMAX",
           "times": [
             "19:30"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:10",
-            "18:35",
-            "21:25"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "11:00"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Dolby Atmos",
-          "times": [
-            "14:30",
-            "18:05",
-            "21:40"
           ]
         },
         {
@@ -925,6 +719,65 @@
           "times": [
             "15:30"
           ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "20:05"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:50",
+            "22:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "19:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:25"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "18:35",
+            "21:25"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOA",
+          "format": "Dolby Atmos",
+          "times": [
+            "18:05",
+            "21:40"
+          ]
         }
       ]
     },
@@ -940,37 +793,13 @@
       "imdbUrl": "",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "13:45",
-            "16:20",
-            "19:15",
-            "21:45"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "13:20",
             "15:50",
             "18:45",
             "21:20"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:40",
-            "13:20",
-            "16:00",
-            "18:50",
-            "21:40"
           ]
         },
         {
@@ -993,6 +822,24 @@
             "16:40",
             "18:50"
           ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "19:15",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "18:50",
+            "21:40"
+          ]
         }
       ]
     },
@@ -1008,29 +855,10 @@
       "imdbUrl": "https://www.imdb.com/title/tt32432428/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "12:45",
-            "19:05"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "UltraAVX",
-          "times": [
-            "15:40",
-            "21:50"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:25",
             "19:10"
           ]
         },
@@ -1048,20 +876,9 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:50",
             "15:30",
             "18:40",
             "21:15"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "13:05",
-            "18:40"
           ]
         },
         {
@@ -1081,6 +898,30 @@
             "16:20",
             "19:15",
             "21:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "19:05"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "UltraAVX",
+          "times": [
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "18:40"
           ]
         }
       ]

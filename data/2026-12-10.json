@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "dateLabel": "2026-12-10",
   "displayDate": "2026-12-10",
-  "generatedAt": "2026-12-07T03:11-05:00",
-  "updatedLabel": "03 h 11",
+  "generatedAt": "2026-12-07T16:54-05:00",
+  "updatedLabel": "16 h 54",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -404,6 +404,14 @@
             "19:10",
             "21:20"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "17:00"
+          ]
         }
       ]
     },
@@ -464,7 +472,9 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
+            "12:55",
             "15:40",
+            "18:25",
             "21:05"
           ]
         },
@@ -780,17 +790,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "12:15"
+            "18:25"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "12:15"
           ]
         },
         {
