@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "2026-12-13",
+  "displayDate": "2026-12-13",
+  "generatedAt": "2026-12-07T03:11-05:00",
+  "updatedLabel": "03 h 11",
+  "location": "Québec, QC",
+  "cinemas": [
+    {
+      "id": "cineplex-sainte-foy",
+      "name": "Cineplex Ste-Foy",
+      "short": "Cineplex Ste-Foy",
+      "source": "https://www.cineplex.com/theatre/cinema-cineplex-odeon-saintefoy?openTM=true"
+    },
+    {
+      "id": "cineplex-beauport",
+      "name": "Cineplex Beauport",
+      "short": "Cineplex Beauport",
+      "source": "https://www.cineplex.com/fr/theatre/Cinema-Cineplex-Odeon-Beauport"
+    },
+    {
+      "id": "cineplex-imax",
+      "name": "Cineplex IMAX",
+      "short": "Cineplex IMAX",
+      "source": "https://www.cineplex.com/fr/theatre/cinema-cineplex-imax-aux-galeries-de-la-capitale"
+    },
+    {
+      "id": "clap-ste-foy",
+      "name": "Le Clap Place Sainte-Foy",
+      "short": "Clap Ste-Foy",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "clap-loretteville",
+      "name": "Le Clap Loretteville",
+      "short": "Clap Loretteville",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "cinema-cartier",
+      "name": "Cinéma Cartier",
+      "short": "Cinéma Cartier",
+      "source": "https://www.cinemacartier.com/"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Emmène-moi",
+      "original": "Emmène-moi",
+      "translation": "",
+      "runtime": "1 h 18",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/emmene-moi.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt39975766/",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le lac des cygnes - Le ballet de l'Opéra de Paris",
+      "original": "Le lac des cygnes - Le ballet de l'Opéra de Paris",
+      "translation": "",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/le-lac-des-cygnes-le-ballet-de-l-opera-de-paris.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:15"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:15"
+          ]
+        }
+      ]
+    }
+  ]
+}

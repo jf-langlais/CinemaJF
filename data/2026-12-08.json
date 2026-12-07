@@ -2,8 +2,8 @@
   "date": "2026-12-08",
   "dateLabel": "2026-12-08",
   "displayDate": "2026-12-08",
-  "generatedAt": "2026-12-06T18:22-05:00",
-  "updatedLabel": "18 h 22",
+  "generatedAt": "2026-12-07T03:11-05:00",
+  "updatedLabel": "03 h 11",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -73,7 +73,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/behemoth.jpg",
-      "imdbRating": 7.1,
+      "imdbRating": 7.2,
       "imdbUrl": "https://www.imdb.com/title/tt36415529/",
       "showings": [
         {
@@ -213,7 +213,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/focker-in-law.jpg",
-      "imdbRating": 6.3,
+      "imdbRating": 6.4,
       "imdbUrl": "https://www.imdb.com/title/tt34966140/",
       "showings": [
         {
@@ -779,17 +779,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "11:45"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "11:45"
+            "18:25"
           ]
         },
         {
