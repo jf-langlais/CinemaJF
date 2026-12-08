@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "dateLabel": "2026-12-09",
   "displayDate": "2026-12-09",
-  "generatedAt": "2026-12-07T16:54-05:00",
-  "updatedLabel": "16 h 54",
+  "generatedAt": "2026-12-08T02:43-05:00",
+  "updatedLabel": "02 h 43",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -310,19 +310,19 @@
         },
         {
           "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "13:00",
             "19:00"
-          ]
-        },
-        {
-          "cinema": "cinema-cartier",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:10"
           ]
         }
       ]
@@ -597,7 +597,6 @@
           "format": "Standard",
           "times": [
             "15:00",
-            "15:10",
             "17:10"
           ]
         }
@@ -634,7 +633,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/santa-claude.jpg",
-      "imdbRating": 5.3,
+      "imdbRating": 5.1,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
@@ -835,17 +834,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "12:15"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "12:15"
+            "18:25"
           ]
         },
         {
@@ -1183,6 +1182,14 @@
           "format": "Standard",
           "times": [
             "21:15"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "15:10"
           ]
         }
       ]
