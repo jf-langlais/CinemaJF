@@ -342,6 +342,17 @@
     "ratingChecked": "2026-12-09",
     "ratingSource": "official-dataset-v1"
   },
+  "dune part two": {
+    "imdbMatchScore": 1.08,
+    "imdbRating": 8.4,
+    "imdbUrl": "https://www.imdb.com/title/tt15239678/",
+    "imdbVotes": 813479,
+    "poster": "posters/dune-part-two.jpg",
+    "posterChecked": "2026-12-09",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-09",
+    "ratingSource": "official-dataset-v1"
+  },
   "e t the extra terrestrial": {
     "imdbMatchScore": 1,
     "imdbRating": 7.9,
@@ -438,6 +449,17 @@
     "posterChecked": "2026-10-03",
     "posterSource": "local-cache",
     "ratingChecked": "2026-11-17",
+    "ratingSource": "official-dataset-v1"
+  },
+  "george michael the faith tour": {
+    "imdbMatchScore": 1.08,
+    "imdbRating": 8.5,
+    "imdbUrl": "https://www.imdb.com/title/tt40564737/",
+    "imdbVotes": 532,
+    "poster": "posters/george-michael-the-faith-tour.jpg",
+    "posterChecked": "2026-12-09",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-09",
     "ratingSource": "official-dataset-v1"
   },
   "geugjangpan syupeo wingseu maegsimeom seupideu": {
@@ -886,7 +908,7 @@
     "imdbRating": null,
     "imdbUrl": "",
     "poster": "",
-    "posterChecked": "2026-10-26",
+    "posterChecked": "2026-12-09",
     "posterSource": "missing"
   },
   "queen budapest": {
@@ -1184,13 +1206,13 @@
     "ratingSource": "official-dataset-v1"
   },
   "the odyssey": {
-    "imdbRating": 8.4,
+    "imdbRating": 8.3,
     "imdbUrl": "https://www.imdb.com/title/tt33764258/",
-    "imdbVotes": 527607,
+    "imdbVotes": 616924,
     "poster": "posters/the-odyssey.jpg",
     "posterChecked": "2026-10-03",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-10-15",
+    "ratingChecked": "2026-12-09",
     "ratingSource": "official-dataset-v1"
   },
   "the only living pickpocket in new york": {
@@ -1208,11 +1230,11 @@
     "imdbMatchScore": 1.0,
     "imdbRating": 6.6,
     "imdbUrl": "https://www.imdb.com/title/tt0338348/",
-    "imdbVotes": 275790,
+    "imdbVotes": 277324,
     "poster": "posters/the-polar-express.jpg",
     "posterChecked": "2026-11-18",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-11-21",
+    "ratingChecked": "2026-12-09",
     "ratingSource": "official-dataset-v1"
   },
   "the shining": {

@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "dateLabel": "2026-12-10",
   "displayDate": "2026-12-10",
-  "generatedAt": "2026-12-09T00:46-05:00",
-  "updatedLabel": "00 h 46",
+  "generatedAt": "2026-12-09T15:59-05:00",
+  "updatedLabel": "15 h 59",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -331,19 +331,19 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "3D",
+          "format": "Standard",
           "times": [
-            "18:40",
-            "21:20"
+            "12:05",
+            "14:50"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "3D",
           "times": [
-            "12:05",
-            "14:50"
+            "18:40",
+            "21:20"
           ]
         },
         {
@@ -749,22 +749,22 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "16:25",
+            "20:05"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
           "format": "3D",
           "times": [
             "12:00",
             "15:25",
             "18:50",
             "22:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "13:00",
-            "16:25",
-            "20:05"
           ]
         },
         {
@@ -789,17 +789,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "12:15"
+            "18:25"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:25"
+            "12:15"
           ]
         },
         {
@@ -852,18 +852,18 @@
         },
         {
           "cinema": "cineplex-imax",
-          "lang": "VOA",
-          "format": "IMAX",
-          "times": [
-            "16:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-imax",
           "lang": "VF",
           "format": "IMAX",
           "times": [
             "19:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "16:00"
           ]
         },
         {
