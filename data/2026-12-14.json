@@ -2,8 +2,8 @@
   "date": "2026-12-14",
   "dateLabel": "2026-12-14",
   "displayDate": "2026-12-14",
-  "generatedAt": "2026-12-09T15:59-05:00",
-  "updatedLabel": "15 h 59",
+  "generatedAt": "2026-12-10T04:38-05:00",
+  "updatedLabel": "04 h 38",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -50,7 +50,7 @@
       "translation": "",
       "runtime": "",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/behemoth.jpg",
       "imdbRating": 7.2,
       "imdbUrl": "https://www.imdb.com/title/tt36415529/",
@@ -87,6 +87,15 @@
             "15:30",
             "21:15"
           ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "21:00"
+          ]
         }
       ]
     },
@@ -110,6 +119,16 @@
             "15:55",
             "19:25",
             "22:05"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:10",
+            "16:15",
+            "19:05"
           ]
         }
       ]
@@ -183,6 +202,17 @@
           "times": [
             "16:30",
             "21:45"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "15:45",
+            "18:30",
+            "21:50"
           ]
         }
       ]
@@ -280,6 +310,17 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "15:30",
+            "18:50",
+            "21:35"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
@@ -336,6 +377,29 @@
             "13:00",
             "15:40",
             "18:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le journal d'une femme de chambre",
+      "original": "Jurnalul unei cameriste",
+      "translation": "Le journal d'une femme de chambre",
+      "runtime": "1 h 34",
+      "genre": "",
+      "badge": "",
+      "poster": "",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "13:10",
+            "17:10"
           ]
         }
       ]
@@ -459,6 +523,17 @@
             "13:35",
             "16:15",
             "19:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:20",
+            "15:50",
+            "18:40",
+            "21:20"
           ]
         },
         {
@@ -592,6 +667,22 @@
           ]
         },
         {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "16:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -624,6 +715,32 @@
           "times": [
             "18:00",
             "21:35"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "16:30",
+            "20:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "12:30"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Dolby Atmos",
+          "times": [
+            "16:00",
+            "19:30"
           ]
         },
         {
@@ -703,6 +820,17 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "15:35",
+            "19:00",
+            "21:40"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VOF",
           "format": "Standard",
@@ -720,7 +848,7 @@
       "translation": "Ô violente nuit 2",
       "runtime": "1 h 50",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/violent-night-2.jpg",
       "imdbRating": 6.4,
       "imdbUrl": "https://www.imdb.com/title/tt32432428/",
@@ -752,6 +880,24 @@
           "format": "Standard",
           "times": [
             "22:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:05",
+            "15:40",
+            "19:15"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:55"
           ]
         }
       ]
