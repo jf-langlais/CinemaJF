@@ -2,8 +2,8 @@
   "date": "2026-12-16",
   "dateLabel": "2026-12-16",
   "displayDate": "2026-12-16",
-  "generatedAt": "2026-12-10T22:28-05:00",
-  "updatedLabel": "22 h 28",
+  "generatedAt": "2026-12-11T15:54-05:00",
+  "updatedLabel": "15 h 54",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -50,7 +50,7 @@
       "translation": "",
       "runtime": "",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/behemoth.jpg",
       "imdbRating": 7.2,
       "imdbUrl": "https://www.imdb.com/title/tt36415529/",
@@ -183,7 +183,7 @@
       "translation": "",
       "runtime": "1 h 51",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/elsinore.jpg",
       "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt37363222/",
@@ -227,7 +227,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/focker-in-law.jpg",
-      "imdbRating": 6.4,
+      "imdbRating": 6.3,
       "imdbUrl": "https://www.imdb.com/title/tt34966140/",
       "showings": [
         {
@@ -296,7 +296,7 @@
       "translation": "",
       "runtime": "1 h 53",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/george-michael-the-faith-tour.jpg",
       "imdbRating": 8.5,
       "imdbUrl": "https://www.imdb.com/title/tt40564737/",
@@ -498,7 +498,7 @@
       "translation": "",
       "runtime": "2 h 00",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/josephine.jpg",
       "imdbRating": 8.0,
       "imdbUrl": "https://www.imdb.com/title/tt32321285/",
@@ -677,7 +677,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/santa-claude.jpg",
-      "imdbRating": 5.1,
+      "imdbRating": 5.0,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
