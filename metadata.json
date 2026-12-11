@@ -552,6 +552,17 @@
     "ratingChecked": "2026-10-14",
     "ratingSource": "official-dataset-v1"
   },
+  "irena s vow": {
+    "imdbMatchScore": 1.0,
+    "imdbRating": 6.9,
+    "imdbUrl": "https://www.imdb.com/title/tt19869662/",
+    "imdbVotes": 4326,
+    "poster": "posters/irena-s-vow.jpg",
+    "posterChecked": "2026-12-10",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-10",
+    "ratingSource": "official-dataset-v1"
+  },
   "josephine": {
     "imdbMatchScore": 1.08,
     "imdbRating": 8.0,
@@ -917,6 +928,17 @@
     "poster": "posters/programme-kino-quebec.jpg",
     "posterChecked": "2026-12-10",
     "posterSource": "local-cache"
+  },
+  "project hail mary": {
+    "imdbMatchScore": 1.08,
+    "imdbRating": 8.2,
+    "imdbUrl": "https://www.imdb.com/title/tt12042730/",
+    "imdbVotes": 620422,
+    "poster": "posters/project-hail-mary.jpg",
+    "posterChecked": "2026-12-10",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-10",
+    "ratingSource": "official-dataset-v1"
   },
   "queen budapest": {
     "imdbMatchScore": 0.778,

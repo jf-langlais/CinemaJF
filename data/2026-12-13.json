@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "dateLabel": "2026-12-13",
   "displayDate": "2026-12-13",
-  "generatedAt": "2026-12-10T04:38-05:00",
-  "updatedLabel": "04 h 38",
+  "generatedAt": "2026-12-10T22:28-05:00",
+  "updatedLabel": "22 h 28",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -50,11 +50,22 @@
       "translation": "",
       "runtime": "",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/behemoth.jpg",
       "imdbRating": 7.2,
       "imdbUrl": "https://www.imdb.com/title/tt36415529/",
       "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:50",
+            "15:10",
+            "18:50",
+            "21:35"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VOA",
@@ -120,6 +131,17 @@
           ]
         },
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:15",
+            "15:55",
+            "19:05",
+            "21:40"
+          ]
+        },
+        {
           "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
@@ -151,6 +173,24 @@
             "15:00",
             "18:25",
             "21:05"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:05",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:20",
+            "19:15"
           ]
         }
       ]
@@ -203,6 +243,17 @@
           "times": [
             "12:35",
             "18:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:10",
+            "16:15",
+            "19:20",
+            "21:45"
           ]
         },
         {
@@ -316,6 +367,24 @@
           ]
         },
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:20",
+            "16:05"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:35",
+            "21:00"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -371,6 +440,17 @@
       "imdbUrl": "https://www.imdb.com/title/tt11995650/",
       "showings": [
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "15:35",
+            "18:30",
+            "21:15"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -401,12 +481,34 @@
       ]
     },
     {
+      "title": "Josephine",
+      "original": "Josephine",
+      "translation": "",
+      "runtime": "2 h 00",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/josephine.jpg",
+      "imdbRating": 8.0,
+      "imdbUrl": "https://www.imdb.com/title/tt32321285/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "18:25",
+            "21:05"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Le journal d'une femme de chambre",
       "original": "Jurnalul unei cameriste",
       "translation": "Le journal d'une femme de chambre",
       "runtime": "1 h 34",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "",
       "imdbRating": null,
       "imdbUrl": "",
@@ -561,6 +663,30 @@
       ]
     },
     {
+      "title": "Projet dernière chance",
+      "original": "Project Hail Mary",
+      "translation": "Projet dernière chance",
+      "runtime": "2 h 36",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/project-hail-mary.jpg",
+      "imdbRating": 8.2,
+      "imdbUrl": "https://www.imdb.com/title/tt12042730/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:20",
+            "14:45",
+            "18:10",
+            "21:25"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Santa Claude",
       "original": "Santa Claude",
       "translation": "",
@@ -580,6 +706,18 @@
             "16:00",
             "19:00",
             "21:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "11:30",
+            "14:00",
+            "16:25",
+            "19:00",
+            "21:35"
           ]
         },
         {
@@ -660,6 +798,17 @@
             "19:00",
             "22:15"
           ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:15",
+            "14:25",
+            "18:20",
+            "21:30"
+          ]
         }
       ]
     },
@@ -695,6 +844,15 @@
       "imdbRating": 6.5,
       "imdbUrl": "https://www.imdb.com/title/tt2321555/",
       "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "15:50"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VF",
@@ -763,6 +921,51 @@
           "times": [
             "18:35",
             "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "13:00",
+            "16:30",
+            "20:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · Dolby Atmos",
+          "times": [
+            "11:00",
+            "18:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · 3D · Dolby Atmos",
+          "times": [
+            "14:30",
+            "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:00",
+            "15:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "19:30"
           ]
         },
         {
@@ -910,6 +1113,18 @@
           ]
         },
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "11:10",
+            "13:40",
+            "16:10",
+            "18:45",
+            "21:20"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VOF",
           "format": "Standard",
@@ -965,6 +1180,28 @@
             "15:35",
             "19:05",
             "21:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "15:40",
+            "19:10",
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "15:00",
+            "18:40",
+            "21:10"
           ]
         },
         {
