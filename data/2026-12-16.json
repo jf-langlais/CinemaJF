@@ -2,8 +2,8 @@
   "date": "2026-12-16",
   "dateLabel": "2026-12-16",
   "displayDate": "2026-12-16",
-  "generatedAt": "2026-12-12T21:55-05:00",
-  "updatedLabel": "21 h 55",
+  "generatedAt": "2026-12-13T12:43-05:00",
+  "updatedLabel": "12 h 43",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -298,7 +298,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/george-michael-the-faith-tour.jpg",
-      "imdbRating": 8.5,
+      "imdbRating": 8.6,
       "imdbUrl": "https://www.imdb.com/title/tt40564737/",
       "showings": [
         {
@@ -355,19 +355,19 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "3D",
+          "format": "Standard",
           "times": [
-            "18:40",
-            "21:20"
+            "12:05",
+            "14:50"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "3D",
           "times": [
-            "12:05",
-            "14:50"
+            "18:40",
+            "21:20"
           ]
         },
         {
@@ -474,20 +474,20 @@
         },
         {
           "cinema": "cinema-cartier",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:00"
-          ]
-        },
-        {
-          "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "13:00",
             "15:40",
             "18:30"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:00"
           ]
         }
       ]
@@ -869,18 +869,18 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "20:20"
+            "13:30",
+            "16:55"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "13:30",
-            "16:55"
+            "20:20"
           ]
         },
         {
@@ -1173,7 +1173,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/you-can-see-everything.jpg",
-      "imdbRating": 8.7,
+      "imdbRating": 8.6,
       "imdbUrl": "https://www.imdb.com/title/tt45368240/",
       "showings": [
         {
