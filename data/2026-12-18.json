@@ -2,8 +2,8 @@
   "date": "2026-12-18",
   "dateLabel": "2026-12-18",
   "displayDate": "2026-12-18",
-  "generatedAt": "2026-12-12T06:06-05:00",
-  "updatedLabel": "06 h 06",
+  "generatedAt": "2026-12-12T21:55-05:00",
+  "updatedLabel": "21 h 55",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -58,15 +58,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "14:20"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "18:10",
@@ -86,11 +77,11 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
+          "lang": "VF",
+          "format": "Standard",
           "times": [
-            "11:00",
-            "14:50"
+            "10:30",
+            "14:20"
           ]
         },
         {
@@ -100,6 +91,33 @@
           "times": [
             "18:40",
             "22:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:40",
+            "22:15"
           ]
         },
         {
@@ -153,6 +171,24 @@
           "times": [
             "21:30"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:40",
+            "18:30"
+          ]
         }
       ]
     },
@@ -176,6 +212,35 @@
             "15:05",
             "18:55",
             "22:25"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · Dolby Atmos",
+          "times": [
+            "11:20",
+            "14:35",
+            "18:25",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "14:55",
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "11:30",
+            "18:15"
           ]
         },
         {
@@ -221,6 +286,24 @@
             "11:00",
             "14:45",
             "18:30"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "21:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "15:30",
+            "18:20"
           ]
         }
       ]
