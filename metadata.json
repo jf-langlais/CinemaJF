@@ -574,6 +574,17 @@
     "ratingChecked": "2026-12-16",
     "ratingSource": "official-dataset-v1"
   },
+  "jumanji open world": {
+    "imdbMatchScore": 1.08,
+    "imdbRating": null,
+    "imdbUrl": "https://www.imdb.com/title/tt26735127/",
+    "imdbVotes": null,
+    "poster": "posters/jumanji-open-world.jpg",
+    "posterChecked": "2026-12-16",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-16",
+    "ratingSource": "official-dataset-v1"
+  },
   "jurnalul unei cameriste": {
     "imdbRating": null,
     "imdbUrl": "",
@@ -675,6 +686,17 @@
     "poster": "posters/le-lac-des-cygnes-le-ballet-de-l-opera-de-paris.jpg",
     "posterChecked": "2026-12-06",
     "posterSource": "local-cache"
+  },
+  "le noel d ernest et celestine": {
+    "imdbMatchScore": 1.08,
+    "imdbRating": null,
+    "imdbUrl": "https://www.imdb.com/title/tt52071006/",
+    "imdbVotes": null,
+    "poster": "posters/le-noel-d-ernest-et-celestine.jpg",
+    "posterChecked": "2026-12-16",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-16",
+    "ratingSource": "official-dataset-v1"
   },
   "les aventuriers voyageurs danemark et les iles feroe": {
     "imdbRating": null,
@@ -1105,6 +1127,17 @@
     "poster": "",
     "posterChecked": "2026-10-31",
     "posterSource": "missing"
+  },
+  "the angry birds movie 3": {
+    "imdbMatchScore": 1.08,
+    "imdbRating": null,
+    "imdbUrl": "https://www.imdb.com/title/tt32557122/",
+    "imdbVotes": null,
+    "poster": "posters/the-angry-birds-movie-3.jpg",
+    "posterChecked": "2026-12-16",
+    "posterSource": "local-cache",
+    "ratingChecked": "2026-12-16",
+    "ratingSource": "official-dataset-v1"
   },
   "the cannes lions international festival of creativity": {
     "imdbRating": null,

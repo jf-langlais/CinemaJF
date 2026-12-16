@@ -2,8 +2,8 @@
   "date": "2026-12-22",
   "dateLabel": "2026-12-22",
   "displayDate": "2026-12-22",
-  "generatedAt": "2026-12-16T07:25-05:00",
-  "updatedLabel": "07 h 25",
+  "generatedAt": "2026-12-16T16:44-05:00",
+  "updatedLabel": "16 h 44",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -152,6 +152,52 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "21:15"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "10:45",
+            "14:15",
+            "18:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "13:15",
+            "16:45",
+            "20:15"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:15",
+            "18:20",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Dolby Atmos",
+          "times": [
+            "21:30"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
@@ -244,6 +290,25 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:00",
+            "14:45",
+            "18:30",
+            "21:20"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VOA",
           "format": "Standard",
@@ -329,6 +394,38 @@
             "18:35",
             "21:10"
           ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:30",
+            "16:15",
+            "18:55"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le Noël d'Ernest et Célestine",
+      "original": "Le Noël d'Ernest et Célestine",
+      "translation": "",
+      "runtime": "1 h 11",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/le-noel-d-ernest-et-celestine.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt52071006/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:30"
+          ]
         }
       ]
     },
@@ -376,6 +473,17 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "13:00",
+            "15:40",
+            "18:45"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VOF",
           "format": "Standard",
@@ -384,6 +492,41 @@
             "14:50",
             "19:10",
             "21:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Angry Birds 3: Le film",
+      "original": "The Angry Birds Movie 3",
+      "translation": "Angry Birds 3: Le film",
+      "runtime": "1 h 38",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-angry-birds-movie-3.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt32557122/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:00",
+            "14:40",
+            "17:20",
+            "20:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:00",
+            "15:15",
+            "16:30",
+            "18:50"
           ]
         }
       ]
@@ -405,6 +548,28 @@
           "format": "Standard",
           "times": [
             "17:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le Chat Chapeauté",
+      "original": "The Cat in the Hat",
+      "translation": "Le Chat Chapeauté",
+      "runtime": "1 h 47",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-cat-in-the-hat.jpg",
+      "imdbRating": 6.5,
+      "imdbUrl": "https://www.imdb.com/title/tt2321555/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "12:30"
           ]
         }
       ]
@@ -438,6 +603,25 @@
           "times": [
             "15:00",
             "21:15"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:50",
+            "14:30",
+            "18:10",
+            "21:35"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:35"
           ]
         },
         {
@@ -480,6 +664,17 @@
             "16:10",
             "18:45",
             "21:20"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:20",
+            "16:00",
+            "18:40"
           ]
         },
         {
