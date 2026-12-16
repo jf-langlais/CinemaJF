@@ -2,8 +2,8 @@
   "date": "2026-12-17",
   "dateLabel": "2026-12-17",
   "displayDate": "2026-12-17",
-  "generatedAt": "2026-12-15T20:12-05:00",
-  "updatedLabel": "20 h 12",
+  "generatedAt": "2026-12-16T07:25-05:00",
+  "updatedLabel": "07 h 25",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -58,6 +58,14 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "15:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
           "format": "3D",
           "times": [
             "19:10",
@@ -76,10 +84,13 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
+          "lang": "VOA",
           "format": "Standard",
           "times": [
-            "15:20"
+            "14:00",
+            "17:30",
+            "18:55",
+            "21:00"
           ]
         },
         {
@@ -93,15 +104,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:10",
-            "22:05"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
           "format": "UltraAVX",
           "times": [
             "14:20"
@@ -110,12 +112,10 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "UltraAVX · 3D",
           "times": [
-            "14:00",
-            "17:30",
-            "18:55",
-            "21:00"
+            "18:10",
+            "22:05"
           ]
         },
         {

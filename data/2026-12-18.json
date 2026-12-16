@@ -2,8 +2,8 @@
   "date": "2026-12-18",
   "dateLabel": "2026-12-18",
   "displayDate": "2026-12-18",
-  "generatedAt": "2026-12-15T20:12-05:00",
-  "updatedLabel": "20 h 12",
+  "generatedAt": "2026-12-16T07:25-05:00",
+  "updatedLabel": "07 h 25",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -58,6 +58,15 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
           "format": "3D",
           "times": [
             "18:10",
@@ -77,11 +86,11 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
+          "lang": "VOA",
+          "format": "UltraAVX",
           "times": [
-            "10:30",
-            "14:20"
+            "11:00",
+            "14:50"
           ]
         },
         {
@@ -94,21 +103,17 @@
           ]
         },
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "11:00",
-            "14:50"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "11:00",
-            "14:50"
+            "11:15",
+            "12:20",
+            "14:30",
+            "14:50",
+            "15:50",
+            "19:45"
           ]
         },
         {
@@ -116,8 +121,34 @@
           "lang": "VF",
           "format": "3D",
           "times": [
+            "18:10",
             "18:40",
+            "21:30",
             "22:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:55",
+            "12:45",
+            "13:50",
+            "15:20",
+            "16:20",
+            "18:20",
+            "20:15",
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "19:10",
+            "22:30"
           ]
         },
         {
@@ -216,6 +247,31 @@
         },
         {
           "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:40",
+            "13:00",
+            "14:55",
+            "16:30",
+            "18:15",
+            "20:00",
+            "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:15",
+            "15:40",
+            "19:00",
+            "22:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "UltraAVX · Dolby Atmos",
           "times": [
@@ -302,6 +358,75 @@
       ]
     },
     {
+      "title": "Ebenezer",
+      "original": "Ebenezer",
+      "translation": "",
+      "runtime": "1 h 56",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/ebenezer.jpg",
+      "imdbRating": 7.2,
+      "imdbUrl": "https://www.imdb.com/title/tt38773219/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:50",
+            "18:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "La nouvelle Belle-Famille",
+      "original": "Focker-in-Law",
+      "translation": "La nouvelle Belle-Famille",
+      "runtime": "1 h 45",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/focker-in-law.jpg",
+      "imdbRating": 6.3,
+      "imdbUrl": "https://www.imdb.com/title/tt34966140/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:25",
+            "19:15"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hexe: Le royaume de la magie",
+      "original": "Hexed",
+      "translation": "Hexe: Le royaume de la magie",
+      "runtime": "1 h 49",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/hexed.jpg",
+      "imdbRating": 6.6,
+      "imdbUrl": "https://www.imdb.com/title/tt38077943/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:05",
+            "13:35",
+            "16:05",
+            "18:35",
+            "21:10"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Murmures",
       "original": "Murmures",
       "translation": "",
@@ -333,6 +458,17 @@
       "imdbRating": 5.0,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "15:45",
+            "18:55",
+            "21:35"
+          ]
+        },
         {
           "cinema": "cinema-cartier",
           "lang": "VOF",
@@ -379,6 +515,26 @@
       "imdbUrl": "https://www.imdb.com/title/tt32558705/",
       "showings": [
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:00",
+            "15:30",
+            "19:05",
+            "22:25"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:00",
+            "21:15"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
@@ -409,6 +565,18 @@
       "imdbUrl": "",
       "showings": [
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "11:10",
+            "13:40",
+            "16:10",
+            "18:45",
+            "21:20"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VOF",
           "format": "Standard",
@@ -418,6 +586,28 @@
             "16:50",
             "19:00",
             "21:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Violent Night 2",
+      "original": "Violent Night 2",
+      "translation": "",
+      "runtime": "1 h 50",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/violent-night-2.jpg",
+      "imdbRating": 6.4,
+      "imdbUrl": "https://www.imdb.com/title/tt32432428/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:35",
+            "21:40"
           ]
         }
       ]
