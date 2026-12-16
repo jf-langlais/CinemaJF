@@ -2,8 +2,8 @@
   "date": "2026-12-15",
   "dateLabel": "2026-12-15",
   "displayDate": "2026-12-15",
-  "generatedAt": "2026-12-15T00:08-05:00",
-  "updatedLabel": "00 h 08",
+  "generatedAt": "2026-12-15T20:12-05:00",
+  "updatedLabel": "20 h 12",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -60,8 +60,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:55",
-            "15:40",
             "18:50",
             "21:35"
           ]
@@ -85,7 +83,7 @@
       "translation": "",
       "runtime": "2 h 20",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/dune-part-three.jpg",
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
@@ -156,8 +154,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:55",
-            "15:55",
             "22:05"
           ]
         },
@@ -166,8 +162,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:40",
-            "16:25",
             "19:05",
             "21:40"
           ]
@@ -199,8 +193,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:10",
-            "15:00",
             "18:25",
             "21:05"
           ]
@@ -210,7 +202,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "15:45",
             "21:45"
           ]
         },
@@ -219,7 +210,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:05",
             "19:15"
           ]
         }
@@ -241,7 +231,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "15:20",
             "21:40"
           ]
         },
@@ -250,7 +239,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:35",
             "18:55"
           ]
         },
@@ -259,8 +247,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:15",
-            "16:15",
             "19:20",
             "21:45"
           ]
@@ -312,8 +298,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:20",
-            "15:05",
             "19:00",
             "21:50"
           ]
@@ -343,15 +327,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "12:30",
-            "15:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "18:45",
@@ -361,28 +336,10 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "12:05",
-            "14:50"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
           "format": "3D",
           "times": [
             "18:30",
             "21:10"
-          ]
-        },
-        {
-          "cinema": "cineplex-beauport",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "13:35",
-            "16:05"
           ]
         },
         {
@@ -454,8 +411,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:45",
-            "15:35",
             "18:30",
             "21:15"
           ]
@@ -480,20 +435,20 @@
         },
         {
           "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:00"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "13:00",
             "15:40",
             "18:30"
-          ]
-        },
-        {
-          "cinema": "cinema-cartier",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:00"
           ]
         }
       ]
@@ -668,7 +623,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:55",
             "18:10",
             "21:25"
           ]
@@ -691,8 +645,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "12:40",
-            "16:00",
             "18:45",
             "21:30"
           ]
@@ -702,8 +654,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "13:45",
-            "16:20",
             "19:00",
             "21:35"
           ]
@@ -781,9 +731,8 @@
           "lang": "VOA",
           "format": "ScreenX",
           "times": [
-            "12:15",
-            "15:40",
-            "19:00"
+            "19:00",
+            "22:15"
           ]
         },
         {
@@ -791,7 +740,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:50",
             "18:20",
             "21:30"
           ]
@@ -820,28 +768,6 @@
       ]
     },
     {
-      "title": "Le Chat Chapeauté",
-      "original": "The Cat in the Hat",
-      "translation": "Le Chat Chapeauté",
-      "runtime": "1 h 47",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/the-cat-in-the-hat.jpg",
-      "imdbRating": 6.5,
-      "imdbUrl": "https://www.imdb.com/title/tt2321555/",
-      "showings": [
-        {
-          "cinema": "cineplex-beauport",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "13:10",
-            "15:50"
-          ]
-        }
-      ]
-    },
-    {
       "title": "Hunger Games: Lever de soleil sur la moisson",
       "original": "The Hunger Games: Sunrise on the Reaping",
       "translation": "Hunger Games: Lever de soleil sur la moisson",
@@ -857,8 +783,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:00",
-            "16:25",
             "20:05"
           ]
         },
@@ -867,18 +791,8 @@
           "lang": "VF",
           "format": "3D",
           "times": [
-            "12:00",
-            "15:25",
             "18:50",
             "22:10"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "18:35"
           ]
         },
         {
@@ -890,12 +804,18 @@
           ]
         },
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "18:35"
+          ]
+        },
+        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "3D",
           "times": [
-            "13:30",
-            "17:00",
             "20:30"
           ]
         },
@@ -904,7 +824,6 @@
           "lang": "VF",
           "format": "UltraAVX · Dolby Atmos",
           "times": [
-            "14:00",
             "18:15"
           ]
         },
@@ -914,15 +833,6 @@
           "format": "UltraAVX · 3D · Dolby Atmos",
           "times": [
             "21:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-beauport",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "13:00",
-            "16:30"
           ]
         },
         {
@@ -1030,8 +940,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:15",
-            "16:55",
             "20:35"
           ]
         }
@@ -1053,8 +961,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "13:45",
-            "16:20",
             "19:15",
             "21:45"
           ]
@@ -1064,8 +970,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "13:20",
-            "15:55",
             "18:45",
             "21:20"
           ]
@@ -1122,8 +1026,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:45",
-            "15:35",
             "19:05",
             "21:55"
           ]
@@ -1133,8 +1035,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:25",
-            "16:00",
             "19:10",
             "21:40"
           ]
@@ -1144,8 +1044,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "12:50",
-            "15:30",
             "18:40",
             "21:10"
           ]

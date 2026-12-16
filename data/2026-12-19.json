@@ -2,8 +2,8 @@
   "date": "2026-12-19",
   "dateLabel": "2026-12-19",
   "displayDate": "2026-12-19",
-  "generatedAt": "2026-12-15T00:08-05:00",
-  "updatedLabel": "00 h 08",
+  "generatedAt": "2026-12-15T20:12-05:00",
+  "updatedLabel": "20 h 12",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -58,15 +58,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "14:20"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "18:10",
@@ -82,6 +73,15 @@
             "15:20",
             "19:10",
             "23:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20"
           ]
         },
         {
@@ -125,17 +125,16 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:00",
             "17:45",
             "21:20"
           ]
         },
         {
           "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Standard",
+          "lang": "VF",
+          "format": "Dolby Atmos",
           "times": [
-            "14:45"
+            "11:00"
           ]
         },
         {
@@ -143,6 +142,7 @@
           "lang": "VOA",
           "format": "Dolby Atmos",
           "times": [
+            "14:45",
             "18:00",
             "21:30"
           ]
@@ -191,7 +191,7 @@
       "translation": "Dune: Troisième partie",
       "runtime": "2 h 20",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/dune-part-three.jpg",
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
@@ -241,17 +241,10 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
+            "10:40",
+            "14:15",
             "18:15",
             "21:40"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "10:40",
-            "14:15"
           ]
         },
         {
