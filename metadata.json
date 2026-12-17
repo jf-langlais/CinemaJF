@@ -669,6 +669,17 @@
     "ratingChecked": "2026-10-01",
     "ratingSource": "official-dataset-v1"
   },
+  "le corset": {
+    "imdbMatchScore": 1.0,
+    "imdbRating": null,
+    "imdbUrl": "https://www.imdb.com/title/tt1180301/",
+    "imdbVotes": null,
+    "poster": "",
+    "posterChecked": "2026-12-16",
+    "posterSource": "missing",
+    "ratingChecked": "2026-12-16",
+    "ratingSource": "official-dataset-v1"
+  },
   "le fantome de l opera": {
     "imdbMatchScore": 1,
     "imdbRating": null,
