@@ -2,8 +2,8 @@
   "date": "2026-12-24",
   "dateLabel": "2026-12-24",
   "displayDate": "2026-12-24",
-  "generatedAt": "2026-12-18T01:36-05:00",
-  "updatedLabel": "01 h 36",
+  "generatedAt": "2026-12-18T08:52-05:00",
+  "updatedLabel": "08 h 52",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -55,6 +55,70 @@
       "imdbRating": 7.0,
       "imdbUrl": "https://www.imdb.com/title/tt21357150/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:10",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "ScreenX",
+          "times": [
+            "11:30",
+            "15:20",
+            "19:10",
+            "23:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "19:40"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "12:00",
+            "15:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",
@@ -156,9 +220,9 @@
       ]
     },
     {
-      "title": "Dune: Part Three",
+      "title": "Dune: Troisième partie",
       "original": "Dune: Part Three",
-      "translation": "",
+      "translation": "Dune: Troisième partie",
       "runtime": "2 h 20",
       "genre": "",
       "badge": "Nouveauté",
@@ -166,6 +230,31 @@
       "imdbRating": 7.9,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:15",
+            "12:15",
+            "15:05",
+            "16:05",
+            "18:55",
+            "19:55",
+            "22:25"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:45",
+            "15:15",
+            "19:25",
+            "22:55"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VOA",
@@ -192,6 +281,23 @@
           "times": [
             "11:20",
             "14:35",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "14:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "11:00",
             "18:30"
           ]
         },
@@ -265,6 +371,24 @@
       "imdbUrl": "https://www.imdb.com/title/tt38077943/",
       "showings": [
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "15:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "19:20",
+            "22:00"
+          ]
+        },
+        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -328,6 +452,24 @@
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "19:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "16:10",
+            "22:10"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",
@@ -448,6 +590,17 @@
       "imdbUrl": "https://www.imdb.com/title/tt30093348/",
       "showings": [
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:10",
+            "22:10"
+          ]
+        },
+        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -470,6 +623,17 @@
       "imdbRating": 5.1,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "16:00",
+            "19:00",
+            "21:45"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VOF",
@@ -513,6 +677,18 @@
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt32557122/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "13:10",
+            "14:50",
+            "15:50",
+            "18:35"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",
@@ -599,6 +775,18 @@
       "imdbUrl": "",
       "showings": [
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:45",
+            "16:20",
+            "19:15",
+            "21:45"
+          ]
+        },
+        {
           "cinema": "cineplex-beauport",
           "lang": "VOF",
           "format": "Standard",
@@ -626,6 +814,30 @@
             "10:40",
             "13:20",
             "16:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ô violente nuit 2",
+      "original": "Violent Night 2",
+      "translation": "Ô violente nuit 2",
+      "runtime": "1 h 50",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/violent-night-2.jpg",
+      "imdbRating": 6.4,
+      "imdbUrl": "https://www.imdb.com/title/tt32432428/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "18:30",
+            "21:20",
+            "21:45"
           ]
         }
       ]

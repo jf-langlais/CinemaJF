@@ -2,8 +2,8 @@
   "date": "2026-12-18",
   "dateLabel": "2026-12-18",
   "displayDate": "2026-12-18",
-  "generatedAt": "2026-12-18T01:36-05:00",
-  "updatedLabel": "01 h 36",
+  "generatedAt": "2026-12-18T08:52-05:00",
+  "updatedLabel": "08 h 52",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -186,14 +186,6 @@
         },
         {
           "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "11:00"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
           "lang": "VOA",
           "format": "Standard",
           "times": [
@@ -275,6 +267,14 @@
           "times": [
             "15:40",
             "18:30"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "11:00"
           ]
         }
       ]
@@ -577,7 +577,7 @@
       ]
     },
     {
-      "title": "Moi, Rocky",
+      "title": "I Play Rocky",
       "original": "I Play Rocky",
       "translation": "Moi, Rocky",
       "runtime": "2 h 08",
@@ -589,19 +589,19 @@
       "showings": [
         {
           "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:20"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
           "lang": "VOA",
           "format": "Standard",
           "times": [
             "18:45",
             "21:45"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:20"
           ]
         }
       ]
