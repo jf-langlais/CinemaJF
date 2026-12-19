@@ -2,8 +2,8 @@
   "date": "2026-12-25",
   "dateLabel": "2026-12-25",
   "displayDate": "2026-12-25",
-  "generatedAt": "2026-12-19T02:55-05:00",
-  "updatedLabel": "02 h 55",
+  "generatedAt": "2026-12-19T09:11-05:00",
+  "updatedLabel": "09 h 11",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -142,6 +142,24 @@
             "14:35",
             "18:25",
             "21:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "15:00",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "11:30",
+            "18:30"
           ]
         }
       ]
