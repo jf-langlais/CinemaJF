@@ -2,8 +2,8 @@
   "date": "2026-12-19",
   "dateLabel": "2026-12-19",
   "displayDate": "2026-12-19",
-  "generatedAt": "2026-12-19T09:11-05:00",
-  "updatedLabel": "09 h 11",
+  "generatedAt": "2026-12-19T13:26-05:00",
+  "updatedLabel": "13 h 26",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -60,8 +60,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:30",
-            "12:30",
             "14:20",
             "16:20",
             "20:10"
@@ -81,7 +79,6 @@
           "lang": "VF",
           "format": "ScreenX",
           "times": [
-            "11:30",
             "15:20",
             "19:10",
             "23:00"
@@ -92,22 +89,11 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "10:00",
-            "12:00",
             "13:45",
             "15:50",
             "17:15",
             "19:40",
             "21:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "11:00",
-            "14:50"
           ]
         },
         {
@@ -183,7 +169,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "10:30",
             "16:00",
             "19:30",
             "21:10"
@@ -265,32 +250,11 @@
           ]
         },
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "11:00"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Behemoth!",
-      "original": "Behemoth!",
-      "translation": "",
-      "runtime": "",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/behemoth.jpg",
-      "imdbRating": 7.2,
-      "imdbUrl": "https://www.imdb.com/title/tt36415529/",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
+          "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "UltraAVX",
           "times": [
-            "10:20"
+            "14:50"
           ]
         }
       ]
@@ -311,8 +275,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:15",
-            "12:15",
             "15:05",
             "16:05",
             "18:55",
@@ -325,7 +287,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "11:45",
             "15:15",
             "19:25",
             "22:55"
@@ -390,7 +351,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:40",
             "14:15",
             "18:15",
             "21:40"
@@ -401,7 +361,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "10:50",
             "14:30",
             "18:30",
             "21:50"
@@ -522,15 +481,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "12:30",
-            "15:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "18:45",
@@ -554,7 +504,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:30",
             "13:30",
             "16:05",
             "18:40"
@@ -569,6 +518,14 @@
             "13:30",
             "16:15",
             "18:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "15:15"
           ]
         }
       ]
@@ -591,36 +548,6 @@
           "times": [
             "18:45",
             "21:45"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:20"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Le journal d'une femme de chambre",
-      "original": "Jurnalul unei cameriste",
-      "translation": "Le journal d'une femme de chambre",
-      "runtime": "1 h 34",
-      "genre": "",
-      "badge": "",
-      "poster": "",
-      "imdbRating": null,
-      "imdbUrl": "",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:50",
-            "13:20"
           ]
         }
       ]
@@ -664,15 +591,6 @@
           "format": "Standard",
           "times": [
             "10:30"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:40",
-            "13:00"
           ]
         }
       ]
@@ -736,7 +654,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "13:25",
             "16:00",
             "18:45",
             "21:30"
@@ -758,7 +675,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:50",
             "13:35",
             "16:15",
             "18:35"
@@ -846,7 +762,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:45",
             "15:15",
             "18:55",
             "22:15"
@@ -877,7 +792,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:40",
             "14:20",
             "18:20",
             "21:40"
@@ -938,7 +852,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:40",
             "13:45",
             "16:20",
             "19:15",
@@ -962,8 +875,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:30",
-            "13:10",
             "15:45",
             "18:55",
             "21:35"
@@ -1010,7 +921,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "13:20",
             "15:55",
             "19:05",
             "21:55"
