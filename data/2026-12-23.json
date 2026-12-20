@@ -2,8 +2,8 @@
   "date": "2026-12-23",
   "dateLabel": "2026-12-23",
   "displayDate": "2026-12-23",
-  "generatedAt": "2026-12-20T13:22-05:00",
-  "updatedLabel": "13 h 22",
+  "generatedAt": "2026-12-20T17:24-05:00",
+  "updatedLabel": "17 h 24",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -469,7 +469,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "12:25",
             "19:15"
           ]
         },
@@ -528,8 +527,7 @@
           "format": "Standard",
           "times": [
             "11:05",
-            "13:35",
-            "16:05"
+            "13:35"
           ]
         },
         {
@@ -1026,7 +1024,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "15:35",
             "21:40"
           ]
         }
