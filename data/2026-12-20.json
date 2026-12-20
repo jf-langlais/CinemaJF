@@ -2,8 +2,8 @@
   "date": "2026-12-20",
   "dateLabel": "2026-12-20",
   "displayDate": "2026-12-20",
-  "generatedAt": "2026-12-19T19:58-05:00",
-  "updatedLabel": "19 h 58",
+  "generatedAt": "2026-12-20T01:19-05:00",
+  "updatedLabel": "01 h 19",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -52,7 +52,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/avengers-doomsday.jpg",
-      "imdbRating": 7.0,
+      "imdbRating": 6.9,
       "imdbUrl": "https://www.imdb.com/title/tt21357150/",
       "showings": [
         {
@@ -104,19 +104,19 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:40",
-            "22:30"
+            "11:00",
+            "14:50"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "11:00",
-            "14:50"
+            "18:40",
+            "22:30"
           ]
         },
         {
@@ -125,7 +125,9 @@
           "format": "Standard",
           "times": [
             "11:00",
+            "11:15",
             "12:20",
+            "14:30",
             "14:50",
             "15:50",
             "19:45"
@@ -136,7 +138,9 @@
           "lang": "VF",
           "format": "3D",
           "times": [
+            "18:10",
             "18:40",
+            "21:30",
             "22:15"
           ]
         },
@@ -332,8 +336,11 @@
           "format": "Standard",
           "times": [
             "11:40",
+            "13:00",
             "14:55",
+            "16:30",
             "18:15",
+            "20:00",
             "21:30"
           ]
         },
@@ -455,7 +462,8 @@
           "format": "Standard",
           "times": [
             "11:50",
-            "18:30"
+            "18:30",
+            "18:40"
           ]
         }
       ]
@@ -740,7 +748,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/santa-claude.jpg",
-      "imdbRating": 5.1,
+      "imdbRating": 5.2,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
@@ -882,7 +890,8 @@
           "format": "Standard",
           "times": [
             "15:00",
-            "21:15"
+            "21:15",
+            "21:20"
           ]
         },
         {
