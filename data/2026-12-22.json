@@ -2,8 +2,8 @@
   "date": "2026-12-22",
   "dateLabel": "2026-12-22",
   "displayDate": "2026-12-22",
-  "generatedAt": "2026-12-20T21:05-05:00",
-  "updatedLabel": "21 h 05",
+  "generatedAt": "2026-12-21T03:54-05:00",
+  "updatedLabel": "03 h 54",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -52,7 +52,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/avengers-doomsday.jpg",
-      "imdbRating": 6.9,
+      "imdbRating": 6.8,
       "imdbUrl": "https://www.imdb.com/title/tt21357150/",
       "showings": [
         {
@@ -100,19 +100,19 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:40",
-            "22:30"
+            "11:00",
+            "14:50"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "11:00",
-            "14:50"
+            "18:40",
+            "22:30"
           ]
         },
         {
@@ -854,7 +854,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/the-cat-in-the-hat.jpg",
-      "imdbRating": 6.5,
+      "imdbRating": 6.4,
       "imdbUrl": "https://www.imdb.com/title/tt2321555/",
       "showings": [
         {

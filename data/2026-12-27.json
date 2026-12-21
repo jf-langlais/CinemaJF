@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-27",
+  "dateLabel": "2026-12-27",
+  "displayDate": "2026-12-27",
+  "generatedAt": "2026-12-21T03:54-05:00",
+  "updatedLabel": "03 h 54",
+  "location": "Québec, QC",
+  "cinemas": [
+    {
+      "id": "cineplex-sainte-foy",
+      "name": "Cineplex Ste-Foy",
+      "short": "Cineplex Ste-Foy",
+      "source": "https://www.cineplex.com/theatre/cinema-cineplex-odeon-saintefoy?openTM=true"
+    },
+    {
+      "id": "cineplex-beauport",
+      "name": "Cineplex Beauport",
+      "short": "Cineplex Beauport",
+      "source": "https://www.cineplex.com/fr/theatre/Cinema-Cineplex-Odeon-Beauport"
+    },
+    {
+      "id": "cineplex-imax",
+      "name": "Cineplex IMAX",
+      "short": "Cineplex IMAX",
+      "source": "https://www.cineplex.com/fr/theatre/cinema-cineplex-imax-aux-galeries-de-la-capitale"
+    },
+    {
+      "id": "clap-ste-foy",
+      "name": "Le Clap Place Sainte-Foy",
+      "short": "Clap Ste-Foy",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "clap-loretteville",
+      "name": "Le Clap Loretteville",
+      "short": "Clap Loretteville",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "cinema-cartier",
+      "name": "Cinéma Cartier",
+      "short": "Cinéma Cartier",
+      "source": "https://www.cinemacartier.com/"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Avengers: Docteur Doom",
+      "original": "Avengers: Doomsday",
+      "translation": "Avengers: Docteur Doom",
+      "runtime": "2 h 45",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/avengers-doomsday.jpg",
+      "imdbRating": 6.8,
+      "imdbUrl": "https://www.imdb.com/title/tt21357150/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:10",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "ScreenX",
+          "times": [
+            "11:30",
+            "15:20",
+            "19:10",
+            "23:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:40",
+            "22:05"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dune: Troisième partie",
+      "original": "Dune: Part Three",
+      "translation": "Dune: Troisième partie",
+      "runtime": "2 h 20",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/dune-part-three.jpg",
+      "imdbRating": 7.9,
+      "imdbUrl": "https://www.imdb.com/title/tt31378509/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · Dolby Atmos",
+          "times": [
+            "11:20",
+            "14:35",
+            "18:25",
+            "21:45"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jumanji: En Monde Ouvert",
+      "original": "Jumanji: Open World",
+      "translation": "Jumanji: En Monde Ouvert",
+      "runtime": "2 h 06",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/jumanji-open-world.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt26735127/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "15:20",
+            "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "15:20",
+            "21:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "M. Inutile",
+      "original": "Mr. Irrelevant",
+      "translation": "M. Inutile",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/mr-irrelevant.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt30093348/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "15:30",
+            "19:00",
+            "21:50"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Angry Birds 3: Le film",
+      "original": "The Angry Birds Movie 3",
+      "translation": "Angry Birds 3: Le film",
+      "runtime": "1 h 38",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-angry-birds-movie-3.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt32557122/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "13:10",
+            "15:50",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:10",
+            "13:45",
+            "16:15",
+            "18:55"
+          ]
+        }
+      ]
+    }
+  ]
+}
