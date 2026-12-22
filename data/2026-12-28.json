@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "2026-12-28",
+  "displayDate": "2026-12-28",
+  "generatedAt": "2026-12-22T03:54-05:00",
+  "updatedLabel": "03 h 54",
+  "location": "Québec, QC",
+  "cinemas": [
+    {
+      "id": "cineplex-sainte-foy",
+      "name": "Cineplex Ste-Foy",
+      "short": "Cineplex Ste-Foy",
+      "source": "https://www.cineplex.com/theatre/cinema-cineplex-odeon-saintefoy?openTM=true"
+    },
+    {
+      "id": "cineplex-beauport",
+      "name": "Cineplex Beauport",
+      "short": "Cineplex Beauport",
+      "source": "https://www.cineplex.com/fr/theatre/Cinema-Cineplex-Odeon-Beauport"
+    },
+    {
+      "id": "cineplex-imax",
+      "name": "Cineplex IMAX",
+      "short": "Cineplex IMAX",
+      "source": "https://www.cineplex.com/fr/theatre/cinema-cineplex-imax-aux-galeries-de-la-capitale"
+    },
+    {
+      "id": "clap-ste-foy",
+      "name": "Le Clap Place Sainte-Foy",
+      "short": "Clap Ste-Foy",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "clap-loretteville",
+      "name": "Le Clap Loretteville",
+      "short": "Clap Loretteville",
+      "source": "https://clap.ca/"
+    },
+    {
+      "id": "cinema-cartier",
+      "name": "Cinéma Cartier",
+      "short": "Cinéma Cartier",
+      "source": "https://www.cinemacartier.com/"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Avengers: Docteur Doom",
+      "original": "Avengers: Doomsday",
+      "translation": "Avengers: Docteur Doom",
+      "runtime": "2 h 45",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/avengers-doomsday.jpg",
+      "imdbRating": 6.8,
+      "imdbUrl": "https://www.imdb.com/title/tt21357150/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:10",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "ScreenX",
+          "times": [
+            "11:30",
+            "15:20",
+            "19:10",
+            "23:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:40",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:00",
+            "12:50",
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:40",
+            "18:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Demain je tombe amoureux",
+      "original": "Demain je tombe amoureux",
+      "translation": "",
+      "runtime": "1 h 47",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/demain-je-tombe-amoureux.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "17:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dune: Troisième partie",
+      "original": "Dune: Part Three",
+      "translation": "Dune: Troisième partie",
+      "runtime": "2 h 20",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/dune-part-three.jpg",
+      "imdbRating": 7.8,
+      "imdbUrl": "https://www.imdb.com/title/tt31378509/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · Dolby Atmos",
+          "times": [
+            "11:20",
+            "14:35",
+            "18:25",
+            "21:45"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "21:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "09:50",
+            "15:30",
+            "18:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jumanji: En Monde Ouvert",
+      "original": "Jumanji: Open World",
+      "translation": "Jumanji: En Monde Ouvert",
+      "runtime": "2 h 06",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/jumanji-open-world.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt26735127/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "15:20",
+            "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "15:20",
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "12:30",
+            "16:50",
+            "19:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "14:40",
+            "21:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "M. Inutile",
+      "original": "Mr. Irrelevant",
+      "translation": "M. Inutile",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/mr-irrelevant.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt30093348/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "15:30",
+            "19:10",
+            "22:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Santa Claude",
+      "original": "Santa Claude",
+      "translation": "",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/santa-claude.jpg",
+      "imdbRating": 5.1,
+      "imdbUrl": "https://www.imdb.com/title/tt45979221/",
+      "showings": [
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "17:10"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Angry Birds 3: Le film",
+      "original": "The Angry Birds Movie 3",
+      "translation": "Angry Birds 3: Le film",
+      "runtime": "1 h 38",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/the-angry-birds-movie-3.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt32557122/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "13:10",
+            "15:50",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:10",
+            "13:45",
+            "16:15",
+            "18:55"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "12:40",
+            "14:50",
+            "19:10",
+            "21:10"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le début",
+      "original": "The Debut",
+      "translation": "Le début",
+      "runtime": "1 h 45",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-debut.jpg",
+      "imdbRating": 7.7,
+      "imdbUrl": "https://www.imdb.com/title/tt34718200/",
+      "showings": [
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "19:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Villeneuve: L'ascension d'une légende",
+      "original": "Villeneuve: L'ascension d'une légende",
+      "translation": "",
+      "runtime": "1 h 42",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/villeneuve-l-ascension-d-une-legende.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "15:00",
+            "21:30"
+          ]
+        }
+      ]
+    }
+  ]
+}

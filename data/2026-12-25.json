@@ -2,8 +2,8 @@
   "date": "2026-12-25",
   "dateLabel": "2026-12-25",
   "displayDate": "2026-12-25",
-  "generatedAt": "2026-12-21T20:25-05:00",
-  "updatedLabel": "20 h 25",
+  "generatedAt": "2026-12-22T03:54-05:00",
+  "updatedLabel": "03 h 54",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -87,19 +87,19 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:40",
-            "22:30"
+            "11:00",
+            "14:50"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "11:00",
-            "14:50"
+            "18:40",
+            "22:30"
           ]
         },
         {
@@ -108,7 +108,7 @@
           "format": "Standard",
           "times": [
             "11:00",
-            "14:45"
+            "14:50"
           ]
         },
         {
@@ -130,7 +130,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/dune-part-three.jpg",
-      "imdbRating": 7.9,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
       "showings": [
         {
@@ -242,8 +242,8 @@
           "times": [
             "12:30",
             "15:30",
-            "19:00",
-            "21:50"
+            "19:10",
+            "22:00"
           ]
         }
       ]
@@ -254,7 +254,7 @@
       "translation": "Angry Birds 3: Le film",
       "runtime": "1 h 38",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/the-angry-birds-movie-3.jpg",
       "imdbRating": null,
       "imdbUrl": "https://www.imdb.com/title/tt32557122/",
