@@ -2,8 +2,8 @@
   "date": "2026-12-23",
   "dateLabel": "2026-12-23",
   "displayDate": "2026-12-23",
-  "generatedAt": "2026-12-21T13:58-05:00",
-  "updatedLabel": "13 h 58",
+  "generatedAt": "2026-12-21T20:25-05:00",
+  "updatedLabel": "20 h 25",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -100,19 +100,19 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
+          "format": "UltraAVX · 3D",
           "times": [
-            "11:00",
-            "14:50"
+            "18:40",
+            "22:30"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
+          "format": "UltraAVX",
           "times": [
-            "18:40",
-            "22:30"
+            "11:00",
+            "14:50"
           ]
         },
         {
@@ -121,7 +121,9 @@
           "format": "Standard",
           "times": [
             "11:00",
+            "11:15",
             "12:20",
+            "14:30",
             "14:50",
             "15:50",
             "19:45"
@@ -132,7 +134,9 @@
           "lang": "VF",
           "format": "3D",
           "times": [
+            "18:10",
             "18:40",
+            "21:30",
             "22:15"
           ]
         },
@@ -448,7 +452,8 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:50"
+            "11:50",
+            "18:30"
           ]
         }
       ]
@@ -469,6 +474,7 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
+            "12:25",
             "19:15"
           ]
         },
@@ -527,7 +533,10 @@
           "format": "Standard",
           "times": [
             "11:05",
-            "13:35"
+            "13:35",
+            "16:05",
+            "18:35",
+            "21:10"
           ]
         },
         {
@@ -813,14 +822,6 @@
             "19:00",
             "21:00"
           ]
-        },
-        {
-          "cinema": "cinema-cartier",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "17:00"
-          ]
         }
       ]
     },
@@ -883,7 +884,8 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "15:00"
+            "15:00",
+            "21:15"
           ]
         },
         {
@@ -1024,6 +1026,7 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
+            "15:35",
             "21:40"
           ]
         }
