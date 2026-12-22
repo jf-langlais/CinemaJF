@@ -2,8 +2,8 @@
   "date": "2026-12-22",
   "dateLabel": "2026-12-22",
   "displayDate": "2026-12-22",
-  "generatedAt": "2026-12-22T03:54-05:00",
-  "updatedLabel": "03 h 54",
+  "generatedAt": "2026-12-22T11:46-05:00",
+  "updatedLabel": "11 h 46",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -60,7 +60,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:30",
             "12:30",
             "14:20",
             "16:20",
@@ -81,7 +80,6 @@
           "lang": "VF",
           "format": "ScreenX",
           "times": [
-            "11:30",
             "15:20",
             "19:10",
             "23:00"
@@ -95,15 +93,6 @@
             "12:00",
             "15:50",
             "19:40"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "11:00",
-            "14:50"
           ]
         },
         {
@@ -176,18 +165,9 @@
         },
         {
           "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "10:40"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "10:30",
             "16:00",
             "19:30",
             "21:10"
@@ -266,26 +246,13 @@
             "15:40",
             "18:30"
           ]
-        }
-      ]
-    },
-    {
-      "title": "Behemoth!",
-      "original": "Behemoth!",
-      "translation": "",
-      "runtime": "",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/behemoth.jpg",
-      "imdbRating": 7.2,
-      "imdbUrl": "https://www.imdb.com/title/tt36415529/",
-      "showings": [
+        },
         {
-          "cinema": "clap-ste-foy",
+          "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "UltraAVX",
           "times": [
-            "10:20"
+            "14:50"
           ]
         }
       ]
@@ -306,7 +273,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:15",
             "12:15",
             "15:05",
             "16:05",
@@ -320,7 +286,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "11:45",
             "15:15",
             "19:25",
             "22:55"
@@ -381,7 +346,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:00",
             "14:30",
             "18:15",
             "21:40"
@@ -392,7 +356,6 @@
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "10:50",
             "14:45",
             "18:30",
             "21:50"
@@ -513,15 +476,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "12:30",
-            "15:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "18:45",
@@ -560,11 +514,20 @@
             "16:15",
             "18:55"
           ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "15:15"
+          ]
         }
       ]
     },
     {
-      "title": "Moi, Rocky",
+      "title": "I Play Rocky",
       "original": "I Play Rocky",
       "translation": "Moi, Rocky",
       "runtime": "2 h 08",
@@ -574,14 +537,6 @@
       "imdbRating": 8.1,
       "imdbUrl": "https://www.imdb.com/title/tt11995650/",
       "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:20"
-          ]
-        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VOA",
@@ -609,7 +564,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:50",
             "13:20"
           ]
         }
@@ -638,27 +592,6 @@
       ]
     },
     {
-      "title": "Le lac des cygnes - Le ballet de l'Opéra de Paris",
-      "original": "Le lac des cygnes - Le ballet de l'Opéra de Paris",
-      "translation": "",
-      "runtime": "",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/le-lac-des-cygnes-le-ballet-de-l-opera-de-paris.jpg",
-      "imdbRating": null,
-      "imdbUrl": "",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:20"
-          ]
-        }
-      ]
-    },
-    {
       "title": "Le Noël d'Ernest et Célestine",
       "original": "Le Noël d'Ernest et Célestine",
       "translation": "",
@@ -670,20 +603,19 @@
       "imdbUrl": "https://www.imdb.com/title/tt52071006/",
       "showings": [
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:40",
-            "13:00"
-          ]
-        },
-        {
           "cinema": "clap-loretteville",
           "lang": "VOF",
           "format": "Standard",
           "times": [
             "10:30"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:00"
           ]
         }
       ]
@@ -769,7 +701,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:50",
             "13:35",
             "16:15",
             "18:35"
@@ -893,7 +824,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:45",
             "15:10",
             "18:50",
             "22:10"
@@ -924,7 +854,6 @@
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "10:40",
             "14:15",
             "18:20",
             "21:40"
@@ -993,7 +922,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:40",
             "13:45",
             "16:20",
             "19:15",
@@ -1017,7 +945,6 @@
           "lang": "VOF",
           "format": "Standard",
           "times": [
-            "10:30",
             "13:10",
             "15:45",
             "18:55",
