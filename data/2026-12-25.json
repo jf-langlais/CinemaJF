@@ -2,8 +2,8 @@
   "date": "2026-12-25",
   "dateLabel": "2026-12-25",
   "displayDate": "2026-12-25",
-  "generatedAt": "2026-12-23T04:59-05:00",
-  "updatedLabel": "04 h 59",
+  "generatedAt": "2026-12-23T12:18-05:00",
+  "updatedLabel": "12 h 18",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -119,6 +119,24 @@
             "18:40",
             "22:00"
           ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:20",
+            "15:20",
+            "18:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "17:30"
+          ]
         }
       ]
     },
@@ -160,6 +178,36 @@
           "times": [
             "11:30",
             "18:30"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:45",
+            "18:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hexe: Le royaume de la magie",
+      "original": "Hexed",
+      "translation": "Hexe: Le royaume de la magie",
+      "runtime": "1 h 49",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/hexed.jpg",
+      "imdbRating": 6.6,
+      "imdbUrl": "https://www.imdb.com/title/tt38077943/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:20"
           ]
         }
       ]
@@ -210,6 +258,45 @@
             "15:20",
             "21:20"
           ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:10"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "12:30",
+            "15:30",
+            "18:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le Noël d'Ernest et Célestine",
+      "original": "Le Noël d'Ernest et Célestine",
+      "translation": "",
+      "runtime": "1 h 11",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/le-noel-d-ernest-et-celestine.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt52071006/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:00"
+          ]
         }
       ]
     },
@@ -249,6 +336,28 @@
       ]
     },
     {
+      "title": "Santa Claude",
+      "original": "Santa Claude",
+      "translation": "",
+      "runtime": "",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/santa-claude.jpg",
+      "imdbRating": 5.1,
+      "imdbUrl": "https://www.imdb.com/title/tt45979221/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:30",
+            "19:00"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Angry Birds 3: Le film",
       "original": "The Angry Birds Movie 3",
       "translation": "Angry Birds 3: Le film",
@@ -279,6 +388,60 @@
             "13:45",
             "16:15",
             "18:55"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:45",
+            "15:15",
+            "18:50"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hunger Games: Lever de soleil sur la moisson",
+      "original": "The Hunger Games: Sunrise on the Reaping",
+      "translation": "Hunger Games: Lever de soleil sur la moisson",
+      "runtime": "2 h 38",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "imdbRating": 7.4,
+      "imdbUrl": "https://www.imdb.com/title/tt32558705/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "14:45",
+            "18:10"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Villeneuve: L'ascension d'une légende",
+      "original": "Villeneuve: L'ascension d'une légende",
+      "translation": "",
+      "runtime": "1 h 42",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/villeneuve-l-ascension-d-une-legende.jpg",
+      "imdbRating": null,
+      "imdbUrl": "",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "16:15",
+            "18:35"
           ]
         }
       ]

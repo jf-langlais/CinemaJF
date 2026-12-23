@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "dateLabel": "2026-12-28",
   "displayDate": "2026-12-28",
-  "generatedAt": "2026-12-23T04:59-05:00",
-  "updatedLabel": "04 h 59",
+  "generatedAt": "2026-12-23T12:18-05:00",
+  "updatedLabel": "12 h 18",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -121,6 +121,28 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:00",
+            "15:50",
+            "17:30",
+            "18:00",
+            "21:00",
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Dolby Atmos",
+          "times": [
+            "21:40"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
@@ -203,6 +225,24 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:00",
+            "14:30",
+            "18:20"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VOA",
           "format": "Standard",
@@ -219,6 +259,28 @@
             "09:50",
             "15:30",
             "18:20"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hexe: Le royaume de la magie",
+      "original": "Hexed",
+      "translation": "Hexe: Le royaume de la magie",
+      "runtime": "1 h 49",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/hexed.jpg",
+      "imdbRating": 6.6,
+      "imdbUrl": "https://www.imdb.com/title/tt38077943/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:50",
+            "13:00"
           ]
         }
       ]
@@ -269,6 +331,34 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:40",
+            "21:50"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "10:20",
+            "13:10",
+            "16:00",
+            "18:50"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:30"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
@@ -286,6 +376,28 @@
           "times": [
             "14:40",
             "21:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le Noël d'Ernest et Célestine",
+      "original": "Le Noël d'Ernest et Célestine",
+      "translation": "",
+      "runtime": "1 h 11",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/le-noel-d-ernest-et-celestine.jpg",
+      "imdbRating": null,
+      "imdbUrl": "https://www.imdb.com/title/tt52071006/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "12:50"
           ]
         }
       ]
@@ -337,6 +449,16 @@
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "15:45",
+            "18:35"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VOF",
           "format": "Standard",
@@ -381,6 +503,18 @@
           ]
         },
         {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:20",
+            "16:15",
+            "19:15",
+            "21:35"
+          ]
+        },
+        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
@@ -417,6 +551,29 @@
       ]
     },
     {
+      "title": "Hunger Games: Lever de soleil sur la moisson",
+      "original": "The Hunger Games: Sunrise on the Reaping",
+      "translation": "Hunger Games: Lever de soleil sur la moisson",
+      "runtime": "2 h 38",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "imdbRating": 7.4,
+      "imdbUrl": "https://www.imdb.com/title/tt32558705/",
+      "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "14:40",
+            "18:10",
+            "21:35"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Villeneuve: L'ascension d'une légende",
       "original": "Villeneuve: L'ascension d'une légende",
       "translation": "",
@@ -427,6 +584,16 @@
       "imdbRating": null,
       "imdbUrl": "",
       "showings": [
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "13:30",
+            "19:00"
+          ]
+        },
         {
           "cinema": "cinema-cartier",
           "lang": "VOF",
