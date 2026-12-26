@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "dateLabel": "2027-01-01",
   "displayDate": "2027-01-01",
-  "generatedAt": "2026-12-26T04:58-05:00",
-  "updatedLabel": "04 h 58",
+  "generatedAt": "2026-12-26T11:25-05:00",
+  "updatedLabel": "11 h 25",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -43,5 +43,37 @@
       "source": "https://www.cinemacartier.com/"
     }
   ],
-  "movies": []
+  "movies": [
+    {
+      "title": "Dune: Part Three",
+      "original": "Dune: Part Three",
+      "translation": "",
+      "runtime": "2 h 20",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/dune-part-three.jpg",
+      "imdbRating": 7.8,
+      "imdbUrl": "https://www.imdb.com/title/tt31378509/",
+      "showings": [
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "11:30",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "15:00",
+            "21:45"
+          ]
+        }
+      ]
+    }
+  ]
 }
