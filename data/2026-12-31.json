@@ -2,8 +2,8 @@
   "date": "2026-12-31",
   "dateLabel": "2026-12-31",
   "displayDate": "2026-12-31",
-  "generatedAt": "2026-12-28T01:33-05:00",
-  "updatedLabel": "01 h 33",
+  "generatedAt": "2026-12-28T12:49-05:00",
+  "updatedLabel": "12 h 49",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -339,14 +339,7 @@
           "format": "Standard",
           "times": [
             "11:00",
-            "14:30"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Dolby Atmos",
-          "times": [
+            "14:30",
             "18:00"
           ]
         },
