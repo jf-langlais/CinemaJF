@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "dateLabel": "2026-12-29",
   "displayDate": "2026-12-29",
-  "generatedAt": "2026-12-27T18:54-05:00",
-  "updatedLabel": "18 h 54",
+  "generatedAt": "2026-12-28T01:33-05:00",
+  "updatedLabel": "01 h 33",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -97,15 +97,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:40",
-            "22:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
           "format": "3D",
           "times": [
             "11:55",
@@ -119,6 +110,15 @@
           "times": [
             "11:00",
             "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
           ]
         },
         {
@@ -507,7 +507,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/jumanji-open-world.jpg",
-      "imdbRating": 6.3,
+      "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
       "showings": [
         {
@@ -721,7 +721,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/mr-irrelevant.jpg",
-      "imdbRating": null,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt30093348/",
       "showings": [
         {
@@ -904,7 +904,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/the-debut.jpg",
-      "imdbRating": 7.7,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt34718200/",
       "showings": [
         {
