@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "dateLabel": "2026-12-29",
   "displayDate": "2026-12-29",
-  "generatedAt": "2026-12-28T12:49-05:00",
-  "updatedLabel": "12 h 49",
+  "generatedAt": "2026-12-28T20:54-05:00",
+  "updatedLabel": "20 h 54",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -97,6 +97,15 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
           "format": "3D",
           "times": [
             "11:55",
@@ -110,15 +119,6 @@
           "times": [
             "11:00",
             "14:50"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:40",
-            "22:30"
           ]
         },
         {
@@ -499,15 +499,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "12:10",
-            "18:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "15:20",
@@ -516,11 +507,11 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
+          "lang": "VF",
           "format": "Standard",
           "times": [
-            "11:40",
-            "18:20"
+            "12:10",
+            "18:30"
           ]
         },
         {
@@ -530,6 +521,15 @@
           "times": [
             "14:50",
             "21:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:40",
+            "18:20"
           ]
         },
         {
@@ -1043,6 +1043,30 @@
           "times": [
             "15:00",
             "21:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "L'homme-loup",
+      "original": "Werwulf",
+      "translation": "L'homme-loup",
+      "runtime": "2 h 00",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/werwulf.jpg",
+      "imdbRating": 7.6,
+      "imdbUrl": "https://www.imdb.com/title/tt35514120/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:45",
+            "15:45",
+            "18:50",
+            "21:35"
           ]
         }
       ]
