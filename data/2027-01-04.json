@@ -2,8 +2,8 @@
   "date": "2027-01-04",
   "dateLabel": "2027-01-04",
   "displayDate": "2027-01-04",
-  "generatedAt": "2026-12-30T10:10-05:00",
-  "updatedLabel": "10 h 10",
+  "generatedAt": "2026-12-30T16:24-05:00",
+  "updatedLabel": "16 h 24",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -118,6 +118,52 @@
           "times": [
             "18:40",
             "22:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "14:25",
+            "16:20",
+            "18:15",
+            "21:40"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "11:00",
+            "14:50",
+            "18:40",
+            "19:45",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:45",
+            "13:25",
+            "15:35",
+            "16:45",
+            "20:45",
+            "21:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "19:00",
+            "22:15"
           ]
         },
         {
@@ -251,6 +297,36 @@
             "12:45",
             "16:15",
             "19:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:05",
+            "15:25",
+            "18:45",
+            "22:05"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "21:25"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "UltraAVX · Dolby Atmos",
+          "times": [
+            "11:20",
+            "14:35",
+            "18:25",
+            "21:45"
           ]
         },
         {
@@ -388,6 +464,16 @@
           ]
         },
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:05",
+            "13:35",
+            "16:05"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -452,6 +538,24 @@
           "format": "3D",
           "times": [
             "14:50",
+            "21:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "15:20",
             "21:20"
           ]
         },
@@ -616,6 +720,17 @@
             "19:00",
             "21:50"
           ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "15:30",
+            "19:10",
+            "22:00"
+          ]
         }
       ]
     },
@@ -639,6 +754,17 @@
             "15:00",
             "18:15",
             "21:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "13:00",
+            "16:00",
+            "19:05",
+            "21:30"
           ]
         },
         {
@@ -696,6 +822,28 @@
           ]
         },
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:10",
+            "12:00",
+            "13:45",
+            "16:15",
+            "18:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "13:10",
+            "15:40",
+            "18:20"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -741,6 +889,17 @@
       "imdbUrl": "https://www.imdb.com/title/tt34718200/",
       "showings": [
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:25",
+            "15:05",
+            "19:20",
+            "21:50"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -780,6 +939,15 @@
       "imdbRating": 7.3,
       "imdbUrl": "https://www.imdb.com/title/tt32558705/",
       "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "18:35",
+            "21:55"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VF",
@@ -831,6 +999,18 @@
           ]
         },
         {
+          "cinema": "cineplex-beauport",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "11:15",
+            "13:40",
+            "16:10",
+            "19:15",
+            "21:50"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VOF",
           "format": "Standard",
@@ -858,6 +1038,30 @@
           "format": "Standard",
           "times": [
             "15:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "L'homme-loup",
+      "original": "Werwulf",
+      "translation": "L'homme-loup",
+      "runtime": "2 h 00",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/werwulf.jpg",
+      "imdbRating": 7.5,
+      "imdbUrl": "https://www.imdb.com/title/tt35514120/",
+      "showings": [
+        {
+          "cinema": "cineplex-beauport",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:45",
+            "15:45",
+            "18:50",
+            "21:35"
           ]
         }
       ]
