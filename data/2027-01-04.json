@@ -2,8 +2,8 @@
   "date": "2027-01-04",
   "dateLabel": "2027-01-04",
   "displayDate": "2027-01-04",
-  "generatedAt": "2026-12-29T18:39-05:00",
-  "updatedLabel": "18 h 39",
+  "generatedAt": "2026-12-30T01:27-05:00",
+  "updatedLabel": "01 h 27",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -164,7 +164,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/dune-part-three.jpg",
-      "imdbRating": 7.8,
+      "imdbRating": 7.7,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
       "showings": [
         {
@@ -318,7 +318,7 @@
       "translation": "Jumanji: En Monde Ouvert",
       "runtime": "2 h 06",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/jumanji-open-world.jpg",
       "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
@@ -450,7 +450,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/le-noel-d-ernest-et-celestine.jpg",
-      "imdbRating": 6.2,
+      "imdbRating": 6.0,
       "imdbUrl": "https://www.imdb.com/title/tt52071006/",
       "showings": [
         {
@@ -471,7 +471,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/santa-claude.jpg",
-      "imdbRating": 5.1,
+      "imdbRating": 5.2,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
@@ -510,7 +510,7 @@
       "translation": "Angry Birds 3: Le film",
       "runtime": "1 h 38",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/the-angry-birds-movie-3.jpg",
       "imdbRating": 5.5,
       "imdbUrl": "https://www.imdb.com/title/tt32557122/",
@@ -557,7 +557,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/the-debut.jpg",
-      "imdbRating": 7.7,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt34718200/",
       "showings": [
         {
@@ -597,7 +597,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-      "imdbRating": 7.4,
+      "imdbRating": 7.3,
       "imdbUrl": "https://www.imdb.com/title/tt32558705/",
       "showings": [
         {
