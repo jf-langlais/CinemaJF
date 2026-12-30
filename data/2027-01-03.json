@@ -2,8 +2,8 @@
   "date": "2027-01-03",
   "dateLabel": "2027-01-03",
   "displayDate": "2027-01-03",
-  "generatedAt": "2026-12-30T01:27-05:00",
-  "updatedLabel": "01 h 27",
+  "generatedAt": "2026-12-30T10:10-05:00",
+  "updatedLabel": "10 h 10",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -55,6 +55,72 @@
       "imdbRating": 6.6,
       "imdbUrl": "https://www.imdb.com/title/tt21357150/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20",
+            "20:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "18:10",
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "ScreenX",
+          "times": [
+            "11:30",
+            "15:20",
+            "19:10",
+            "23:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "19:45",
+            "21:15"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "11:55",
+            "15:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VF",
@@ -158,9 +224,9 @@
       ]
     },
     {
-      "title": "Dune: Part Three",
+      "title": "Dune: Troisième partie",
       "original": "Dune: Part Three",
-      "translation": "",
+      "translation": "Dune: Troisième partie",
       "runtime": "2 h 20",
       "genre": "",
       "badge": "",
@@ -168,6 +234,28 @@
       "imdbRating": 7.7,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:15",
+            "15:45",
+            "19:15",
+            "22:45"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:45",
+            "15:15",
+            "18:45",
+            "22:15"
+          ]
+        },
         {
           "cinema": "cineplex-imax",
           "lang": "VOA",
@@ -294,6 +382,16 @@
       "imdbUrl": "https://www.imdb.com/title/tt38077943/",
       "showings": [
         {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "11:15",
+            "14:00",
+            "16:50"
+          ]
+        },
+        {
           "cinema": "clap-ste-foy",
           "lang": "VF",
           "format": "Standard",
@@ -320,11 +418,47 @@
       "translation": "Jumanji: En Monde Ouvert",
       "runtime": "2 h 06",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/jumanji-open-world.jpg",
       "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:10",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "3D",
+          "times": [
+            "15:20",
+            "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "11:40",
+            "18:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "14:50",
+            "21:20"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VF",
@@ -488,6 +622,30 @@
       ]
     },
     {
+      "title": "M. Inutile",
+      "original": "Mr. Irrelevant",
+      "translation": "M. Inutile",
+      "runtime": "",
+      "genre": "",
+      "badge": "Nouveauté",
+      "poster": "posters/mr-irrelevant.jpg",
+      "imdbRating": 7.7,
+      "imdbUrl": "https://www.imdb.com/title/tt30093348/",
+      "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:05",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        }
+      ]
+    },
+    {
       "title": "Santa Claude",
       "original": "Santa Claude",
       "translation": "",
@@ -498,6 +656,17 @@
       "imdbRating": 5.2,
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "12:00",
+            "15:00",
+            "18:15",
+            "21:15"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VOF",
@@ -539,6 +708,19 @@
       "imdbRating": 5.5,
       "imdbUrl": "https://www.imdb.com/title/tt32557122/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:40",
+            "11:00",
+            "13:10",
+            "13:40",
+            "15:50",
+            "18:30"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VF",
@@ -665,6 +847,16 @@
       "imdbRating": null,
       "imdbUrl": "",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "16:20",
+            "19:15",
+            "21:45"
+          ]
+        },
         {
           "cinema": "clap-ste-foy",
           "lang": "VOF",

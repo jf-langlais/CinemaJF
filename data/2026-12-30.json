@@ -2,8 +2,8 @@
   "date": "2026-12-30",
   "dateLabel": "2026-12-30",
   "displayDate": "2026-12-30",
-  "generatedAt": "2026-12-30T01:27-05:00",
-  "updatedLabel": "01 h 27",
+  "generatedAt": "2026-12-30T10:10-05:00",
+  "updatedLabel": "10 h 10",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -58,16 +58,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "14:20",
-            "20:10"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "3D",
           "times": [
             "18:10",
@@ -87,6 +77,16 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20",
+            "20:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
           "format": "Standard",
           "times": [
@@ -101,15 +101,6 @@
           "times": [
             "11:55",
             "15:55"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "11:00",
-            "14:50"
           ]
         },
         {
@@ -228,6 +219,15 @@
           "times": [
             "15:40",
             "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
           ]
         }
       ]
@@ -487,21 +487,21 @@
           ]
         },
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:20",
-            "13:15"
-          ]
-        },
-        {
           "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "10:50",
             "13:00"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:20",
+            "13:15"
           ]
         }
       ]
@@ -580,15 +580,6 @@
         },
         {
           "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "11:15",
-            "14:20"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
           "lang": "VOA",
           "format": "Standard",
           "times": [
@@ -641,6 +632,15 @@
           "times": [
             "14:40",
             "21:30"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VF",
+          "format": "Dolby Atmos",
+          "times": [
+            "11:15",
+            "14:20"
           ]
         }
       ]
@@ -700,20 +700,20 @@
       "imdbUrl": "https://www.imdb.com/title/tt52071006/",
       "showings": [
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "10:40",
-            "12:50"
-          ]
-        },
-        {
           "cinema": "clap-loretteville",
           "lang": "VOF",
           "format": "Standard",
           "times": [
             "10:30",
+            "12:50"
+          ]
+        },
+        {
+          "cinema": "clap-ste-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "10:40",
             "12:50"
           ]
         }

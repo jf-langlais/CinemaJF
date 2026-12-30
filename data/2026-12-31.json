@@ -2,8 +2,8 @@
   "date": "2026-12-31",
   "dateLabel": "2026-12-31",
   "displayDate": "2026-12-31",
-  "generatedAt": "2026-12-30T01:27-05:00",
-  "updatedLabel": "01 h 27",
+  "generatedAt": "2026-12-30T10:10-05:00",
+  "updatedLabel": "10 h 10",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -451,7 +451,7 @@
       "translation": "Jumanji: En Monde Ouvert",
       "runtime": "2 h 06",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/jumanji-open-world.jpg",
       "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
@@ -646,7 +646,7 @@
       "translation": "M. Inutile",
       "runtime": "",
       "genre": "",
-      "badge": "",
+      "badge": "Nouveauté",
       "poster": "posters/mr-irrelevant.jpg",
       "imdbRating": 7.7,
       "imdbUrl": "https://www.imdb.com/title/tt30093348/",
