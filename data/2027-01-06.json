@@ -2,8 +2,8 @@
   "date": "2027-01-06",
   "dateLabel": "2027-01-06",
   "displayDate": "2027-01-06",
-  "generatedAt": "2026-12-31T05:55-05:00",
-  "updatedLabel": "05 h 55",
+  "generatedAt": "2026-12-31T13:45-05:00",
+  "updatedLabel": "13 h 45",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -213,6 +213,24 @@
             "17:30",
             "21:15"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "18:30"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "15:40",
+            "21:20"
+          ]
         }
       ]
     },
@@ -235,6 +253,14 @@
             "10:30",
             "15:35",
             "18:35"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "17:00"
           ]
         }
       ]
@@ -361,6 +387,24 @@
           "format": "Standard",
           "times": [
             "21:25"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "18:20"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "15:30",
+            "21:10"
           ]
         }
       ]
@@ -563,6 +607,25 @@
           "times": [
             "21:55"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:30",
+            "16:50",
+            "19:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "14:40",
+            "21:30"
+          ]
         }
       ]
     },
@@ -718,6 +781,14 @@
             "16:00",
             "18:35"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "17:10"
+          ]
         }
       ]
     },
@@ -785,6 +856,17 @@
             "18:45",
             "21:10"
           ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:40",
+            "14:50",
+            "19:10",
+            "21:10"
+          ]
         }
       ]
     },
@@ -826,6 +908,15 @@
           "times": [
             "15:50",
             "21:25"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "12:50",
+            "19:20"
           ]
         }
       ]
@@ -931,6 +1022,15 @@
             "13:20",
             "15:55",
             "19:10"
+          ]
+        },
+        {
+          "cinema": "cinema-cartier",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "15:00",
+            "21:30"
           ]
         }
       ]
