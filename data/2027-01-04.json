@@ -2,8 +2,8 @@
   "date": "2027-01-04",
   "dateLabel": "2027-01-04",
   "displayDate": "2027-01-04",
-  "generatedAt": "2026-12-30T21:42-05:00",
-  "updatedLabel": "21 h 42",
+  "generatedAt": "2026-12-31T05:55-05:00",
+  "updatedLabel": "05 h 55",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -378,20 +378,20 @@
         },
         {
           "cinema": "clap-loretteville",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:25"
-          ]
-        },
-        {
-          "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "11:00",
             "14:30",
             "18:00"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:25"
           ]
         },
         {
@@ -421,7 +421,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/focker-in-law.jpg",
-      "imdbRating": 6.3,
+      "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt34966140/",
       "showings": [
         {
@@ -500,7 +500,7 @@
       "translation": "Jumanji: En Monde Ouvert",
       "runtime": "2 h 06",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/jumanji-open-world.jpg",
       "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
@@ -705,9 +705,9 @@
       "translation": "M. Inutile",
       "runtime": "",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/mr-irrelevant.jpg",
-      "imdbRating": 7.7,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt30093348/",
       "showings": [
         {

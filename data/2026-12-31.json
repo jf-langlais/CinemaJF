@@ -2,8 +2,8 @@
   "date": "2026-12-31",
   "dateLabel": "2026-12-31",
   "displayDate": "2026-12-31",
-  "generatedAt": "2026-12-30T21:42-05:00",
-  "updatedLabel": "21 h 42",
+  "generatedAt": "2026-12-31T05:55-05:00",
+  "updatedLabel": "05 h 55",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -58,6 +58,16 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "10:30",
+            "14:20",
+            "20:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
           "format": "3D",
           "times": [
             "18:10",
@@ -73,25 +83,6 @@
             "15:20",
             "19:10",
             "23:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "10:30",
-            "14:20",
-            "20:10"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:40",
-            "22:30"
           ]
         },
         {
@@ -119,6 +110,15 @@
           "times": [
             "11:00",
             "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
           ]
         },
         {
@@ -381,7 +381,7 @@
       "genre": "",
       "badge": "",
       "poster": "posters/focker-in-law.jpg",
-      "imdbRating": 6.3,
+      "imdbRating": 6.2,
       "imdbUrl": "https://www.imdb.com/title/tt34966140/",
       "showings": [
         {
@@ -459,15 +459,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "3D",
-          "times": [
-            "15:20",
-            "21:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
           "format": "Standard",
           "times": [
             "12:10",
@@ -476,11 +467,11 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
+          "lang": "VF",
           "format": "3D",
           "times": [
-            "14:50",
-            "21:20"
+            "15:20",
+            "21:30"
           ]
         },
         {
@@ -490,6 +481,15 @@
           "times": [
             "11:40",
             "18:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "3D",
+          "times": [
+            "14:50",
+            "21:20"
           ]
         },
         {
@@ -648,7 +648,7 @@
       "genre": "",
       "badge": "Nouveauté",
       "poster": "posters/mr-irrelevant.jpg",
-      "imdbRating": 7.7,
+      "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt30093348/",
       "showings": [
         {
