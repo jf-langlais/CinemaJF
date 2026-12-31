@@ -2,8 +2,8 @@
   "date": "2027-01-05",
   "dateLabel": "2027-01-05",
   "displayDate": "2027-01-05",
-  "generatedAt": "2026-12-30T16:24-05:00",
-  "updatedLabel": "16 h 24",
+  "generatedAt": "2026-12-30T21:42-05:00",
+  "updatedLabel": "21 h 42",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -1037,6 +1037,17 @@
       "imdbRating": 7.5,
       "imdbUrl": "https://www.imdb.com/title/tt35514120/",
       "showings": [
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "13:05",
+            "15:50",
+            "18:50",
+            "21:50"
+          ]
+        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",
