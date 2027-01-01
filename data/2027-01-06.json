@@ -2,8 +2,8 @@
   "date": "2027-01-06",
   "dateLabel": "2027-01-06",
   "displayDate": "2027-01-06",
-  "generatedAt": "2026-12-31T19:35-05:00",
-  "updatedLabel": "19 h 35",
+  "generatedAt": "2027-01-01T03:19-05:00",
+  "updatedLabel": "03 h 19",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -86,6 +86,23 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "13:00",
+            "16:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "20:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
           "format": "Standard",
           "times": [
             "21:00",
@@ -99,23 +116,6 @@
           "times": [
             "14:00",
             "17:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "13:00",
-            "16:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "20:00"
           ]
         },
         {
@@ -240,7 +240,7 @@
       "translation": "",
       "runtime": "1 h 47",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/demain-je-tombe-amoureux.jpg",
       "imdbRating": null,
       "imdbUrl": "",
@@ -327,19 +327,19 @@
         },
         {
           "cinema": "cineplex-imax",
-          "lang": "VF",
-          "format": "IMAX",
-          "times": [
-            "18:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-imax",
           "lang": "VOA",
           "format": "IMAX",
           "times": [
             "15:00",
             "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "18:15"
           ]
         },
         {
@@ -373,20 +373,20 @@
         },
         {
           "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:25"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "11:00",
             "14:30",
             "18:00"
-          ]
-        },
-        {
-          "cinema": "clap-loretteville",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:25"
           ]
         },
         {
@@ -876,7 +876,7 @@
       "translation": "Le début",
       "runtime": "1 h 45",
       "genre": "",
-      "badge": "Nouveauté",
+      "badge": "",
       "poster": "posters/the-debut.jpg",
       "imdbRating": 7.8,
       "imdbUrl": "https://www.imdb.com/title/tt34718200/",

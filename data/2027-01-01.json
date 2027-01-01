@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "dateLabel": "2027-01-01",
   "displayDate": "2027-01-01",
-  "generatedAt": "2026-12-31T19:35-05:00",
-  "updatedLabel": "19 h 35",
+  "generatedAt": "2027-01-01T03:19-05:00",
+  "updatedLabel": "03 h 19",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -88,24 +88,6 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "11:00",
-            "14:50"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:40",
-            "22:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
           "format": "Standard",
           "times": [
             "19:45",
@@ -119,6 +101,24 @@
           "times": [
             "11:55",
             "15:55"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX",
+          "times": [
+            "11:00",
+            "14:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOA",
+          "format": "UltraAVX · 3D",
+          "times": [
+            "18:40",
+            "22:30"
           ]
         },
         {
@@ -335,20 +335,20 @@
         },
         {
           "cinema": "cineplex-imax",
-          "lang": "VF",
-          "format": "IMAX",
-          "times": [
-            "15:00",
-            "21:45"
-          ]
-        },
-        {
-          "cinema": "cineplex-imax",
           "lang": "VOA",
           "format": "IMAX",
           "times": [
             "11:30",
             "18:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "15:00",
+            "21:45"
           ]
         },
         {
@@ -382,20 +382,20 @@
         },
         {
           "cinema": "clap-loretteville",
+          "lang": "VOA",
+          "format": "Standard",
+          "times": [
+            "21:25"
+          ]
+        },
+        {
+          "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "11:00",
             "14:30",
             "18:00"
-          ]
-        },
-        {
-          "cinema": "clap-loretteville",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "21:25"
           ]
         },
         {

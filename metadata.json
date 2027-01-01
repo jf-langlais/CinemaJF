@@ -85,7 +85,7 @@
     "poster": "posters/avengers-doomsday.jpg",
     "posterChecked": "2026-12-08",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "avengers endgame": {
@@ -357,7 +357,7 @@
     "poster": "posters/dune-part-three.jpg",
     "posterChecked": "2026-12-08",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "dune part two": {
@@ -456,7 +456,7 @@
     "poster": "posters/focker-in-law.jpg",
     "posterChecked": "2026-11-19",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "forgotten island": {
@@ -535,7 +535,7 @@
     "poster": "posters/hexed.jpg",
     "posterChecked": "2026-11-18",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "how to rob a bank": {
@@ -600,14 +600,14 @@
     "poster": "posters/jumanji-open-world.jpg",
     "posterChecked": "2026-12-16",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "jurnalul unei cameriste": {
     "imdbRating": null,
     "imdbUrl": "",
     "poster": "",
-    "posterChecked": "2026-12-31",
+    "posterChecked": "2027-01-01",
     "posterSource": "missing"
   },
   "juste une illusion": {
@@ -693,9 +693,9 @@
     "imdbUrl": "https://www.imdb.com/title/tt1180301/",
     "imdbVotes": null,
     "poster": "",
-    "posterChecked": "2026-12-31",
+    "posterChecked": "2027-01-01",
     "posterSource": "missing",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "le fantome de l opera": {
@@ -724,14 +724,14 @@
     "poster": "posters/le-noel-d-ernest-et-celestine.jpg",
     "posterChecked": "2026-12-16",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "les aventuriers voyageurs danemark et les iles feroe": {
     "imdbRating": null,
     "imdbUrl": "",
     "poster": "",
-    "posterChecked": "2026-12-31",
+    "posterChecked": "2027-01-01",
     "posterSource": "missing"
   },
   "les aventuriers voyageurs gino chouinard aux iles de guadeloupe": {
@@ -810,7 +810,7 @@
     "poster": "posters/mr-irrelevant.jpg",
     "posterChecked": "2026-12-18",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "murmures": {
@@ -1070,7 +1070,7 @@
     "poster": "posters/santa-claude.jpg",
     "posterChecked": "2026-11-13",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "scoob": {
@@ -1176,7 +1176,7 @@
     "poster": "posters/the-angry-birds-movie-3.jpg",
     "posterChecked": "2026-12-16",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "the cannes lions international festival of creativity": {
@@ -1205,7 +1205,7 @@
     "poster": "posters/the-debut.jpg",
     "posterChecked": "2026-12-22",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "the devils": {
@@ -1260,7 +1260,7 @@
     "poster": "posters/the-hunger-games-sunrise-on-the-reaping.jpg",
     "posterChecked": "2026-11-11",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "the hunger games the ballad of songbirds snakes": {
@@ -1495,7 +1495,7 @@
     "poster": "posters/werwulf.jpg",
     "posterChecked": "2026-12-28",
     "posterSource": "local-cache",
-    "ratingChecked": "2026-12-31",
+    "ratingChecked": "2027-01-01",
     "ratingSource": "official-dataset-v1"
   },
   "whalefall": {
