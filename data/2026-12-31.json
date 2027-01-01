@@ -2,8 +2,8 @@
   "date": "2026-12-31",
   "dateLabel": "2026-12-31",
   "displayDate": "2026-12-31",
-  "generatedAt": "2026-12-31T13:45-05:00",
-  "updatedLabel": "13 h 45",
+  "generatedAt": "2026-12-31T19:35-05:00",
+  "updatedLabel": "19 h 35",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -55,52 +55,6 @@
       "imdbRating": 6.6,
       "imdbUrl": "https://www.imdb.com/title/tt21357150/",
       "showings": [
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "3D",
-          "times": [
-            "18:10",
-            "22:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "ScreenX",
-          "times": [
-            "15:20",
-            "19:10",
-            "23:00"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "14:20",
-            "20:10"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "19:45",
-            "21:15"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "UltraAVX · 3D",
-          "times": [
-            "18:40",
-            "22:30"
-          ]
-        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VF",
@@ -181,36 +135,43 @@
         },
         {
           "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
+          "lang": "VF",
           "format": "3D",
           "times": [
-            "15:55"
+            "22:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "ScreenX",
+          "times": [
+            "23:00"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "20:10"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "UltraAVX",
-          "times": [
-            "14:50"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
           "format": "Standard",
           "times": [
-            "14:00",
-            "17:30"
+            "19:45",
+            "21:15"
           ]
         },
         {
-          "cinema": "clap-ste-foy",
+          "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "UltraAVX · 3D",
           "times": [
-            "14:45",
-            "18:20"
+            "22:30"
           ]
         }
       ]
@@ -233,20 +194,11 @@
           "times": [
             "17:00"
           ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "15:40",
-            "18:40"
-          ]
         }
       ]
     },
     {
-      "title": "Dune: Troisième partie",
+      "title": "Dune: Part Three",
       "original": "Dune: Part Three",
       "translation": "Dune: Troisième partie",
       "runtime": "2 h 20",
@@ -256,26 +208,6 @@
       "imdbRating": 7.7,
       "imdbUrl": "https://www.imdb.com/title/tt31378509/",
       "showings": [
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:45",
-            "19:15",
-            "22:45"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "15:15",
-            "18:45",
-            "22:15"
-          ]
-        },
         {
           "cinema": "cineplex-beauport",
           "lang": "VOA",
@@ -297,18 +229,9 @@
         },
         {
           "cinema": "cineplex-imax",
-          "lang": "VOA",
-          "format": "IMAX",
-          "times": [
-            "14:45"
-          ]
-        },
-        {
-          "cinema": "cineplex-imax",
           "lang": "VF",
           "format": "IMAX",
           "times": [
-            "11:00",
             "18:30"
           ]
         },
@@ -341,42 +264,19 @@
           ]
         },
         {
-          "cinema": "clap-ste-foy",
+          "cinema": "cineplex-sainte-foy",
           "lang": "VF",
           "format": "Standard",
           "times": [
-            "14:10",
-            "18:20"
+            "22:45"
           ]
         },
         {
-          "cinema": "clap-ste-foy",
+          "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
           "format": "Standard",
           "times": [
-            "14:30",
-            "18:00"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "La nouvelle Belle-Famille",
-      "original": "Focker-in-Law",
-      "translation": "La nouvelle Belle-Famille",
-      "runtime": "1 h 45",
-      "genre": "",
-      "badge": "",
-      "poster": "posters/focker-in-law.jpg",
-      "imdbRating": 6.2,
-      "imdbUrl": "https://www.imdb.com/title/tt34966140/",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:55"
+            "22:15"
           ]
         }
       ]
@@ -409,15 +309,6 @@
             "10:50",
             "13:00"
           ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "14:00",
-            "16:50"
-          ]
         }
       ]
     },
@@ -433,24 +324,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt26735127/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "3D",
-          "times": [
-            "15:20",
-            "21:30"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOA",
-          "format": "3D",
-          "times": [
-            "14:50",
-            "21:20"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -465,14 +338,6 @@
           "format": "3D",
           "times": [
             "15:20"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "18:45"
           ]
         },
         {
@@ -516,67 +381,17 @@
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VF",
-          "format": "Standard",
+          "format": "3D",
           "times": [
-            "18:30"
+            "21:30"
           ]
         },
         {
           "cinema": "cineplex-sainte-foy",
           "lang": "VOA",
-          "format": "Standard",
+          "format": "3D",
           "times": [
-            "18:20"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Dolby Atmos",
-          "times": [
-            "14:20"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Le journal d'une femme de chambre",
-      "original": "Jurnalul unei cameriste",
-      "translation": "Le journal d'une femme de chambre",
-      "runtime": "1 h 34",
-      "genre": "",
-      "badge": "",
-      "poster": "",
-      "imdbRating": null,
-      "imdbUrl": "",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "16:50"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Le corset",
-      "original": "Le corset",
-      "translation": "",
-      "runtime": "1 h 30",
-      "genre": "",
-      "badge": "",
-      "poster": "",
-      "imdbRating": null,
-      "imdbUrl": "https://www.imdb.com/title/tt1180301/",
-      "showings": [
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "14:35"
+            "21:20"
           ]
         }
       ]
@@ -615,16 +430,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt30093348/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:30",
-            "19:00",
-            "22:10"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -632,6 +437,14 @@
             "12:30",
             "15:30",
             "18:20"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "22:10"
           ]
         }
       ]
@@ -648,16 +461,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt45979221/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "15:00",
-            "18:15",
-            "21:15"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VOF",
           "format": "Standard",
@@ -665,14 +468,6 @@
             "13:00",
             "16:00",
             "18:55"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "18:45"
           ]
         },
         {
@@ -692,6 +487,14 @@
           "times": [
             "10:30",
             "17:10"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "21:15"
           ]
         }
       ]
@@ -729,15 +532,6 @@
           ]
         },
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "16:05",
-            "19:10"
-          ]
-        },
-        {
           "cinema": "clap-loretteville",
           "lang": "VF",
           "format": "Standard",
@@ -757,15 +551,6 @@
             "12:40",
             "14:50",
             "19:10"
-          ]
-        },
-        {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:50",
-            "18:30"
           ]
         }
       ]
@@ -792,28 +577,12 @@
           ]
         },
         {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "18:50"
-          ]
-        },
-        {
           "cinema": "cinema-cartier",
           "lang": "VF",
           "format": "Standard",
           "times": [
             "12:50",
             "19:20"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "16:10"
           ]
         }
       ]
@@ -845,22 +614,6 @@
             "14:40",
             "18:10"
           ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:30"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOA",
-          "format": "Standard",
-          "times": [
-            "18:15"
-          ]
         }
       ]
     },
@@ -876,16 +629,6 @@
       "imdbUrl": "",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "16:20",
-            "19:15",
-            "21:45"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VOF",
           "format": "Standard",
@@ -893,14 +636,6 @@
             "13:40",
             "16:10",
             "19:00"
-          ]
-        },
-        {
-          "cinema": "clap-ste-foy",
-          "lang": "VOF",
-          "format": "Standard",
-          "times": [
-            "18:55"
           ]
         },
         {
@@ -920,6 +655,14 @@
           "times": [
             "15:00"
           ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VOF",
+          "format": "Standard",
+          "times": [
+            "21:45"
+          ]
         }
       ]
     },
@@ -935,16 +678,6 @@
       "imdbUrl": "https://www.imdb.com/title/tt35514120/",
       "showings": [
         {
-          "cinema": "cineplex-sainte-foy",
-          "lang": "VF",
-          "format": "Standard",
-          "times": [
-            "15:30",
-            "19:00",
-            "22:00"
-          ]
-        },
-        {
           "cinema": "cineplex-beauport",
           "lang": "VF",
           "format": "Standard",
@@ -952,6 +685,14 @@
             "12:45",
             "15:45",
             "18:50"
+          ]
+        },
+        {
+          "cinema": "cineplex-sainte-foy",
+          "lang": "VF",
+          "format": "Standard",
+          "times": [
+            "22:00"
           ]
         }
       ]
