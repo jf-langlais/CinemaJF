@@ -2,8 +2,8 @@
   "date": "2027-01-08",
   "dateLabel": "2027-01-08",
   "displayDate": "2027-01-08",
-  "generatedAt": "2027-01-02T01:15-05:00",
-  "updatedLabel": "01 h 15",
+  "generatedAt": "2027-01-02T08:51-05:00",
+  "updatedLabel": "08 h 51",
   "location": "Québec, QC",
   "cinemas": [
     {
@@ -44,6 +44,36 @@
     }
   ],
   "movies": [
+    {
+      "title": "Dune: Part Three",
+      "original": "Dune: Part Three",
+      "translation": "",
+      "runtime": "2 h 20",
+      "genre": "",
+      "badge": "",
+      "poster": "posters/dune-part-three.jpg",
+      "imdbRating": 7.7,
+      "imdbUrl": "https://www.imdb.com/title/tt31378509/",
+      "showings": [
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VOA",
+          "format": "IMAX",
+          "times": [
+            "15:00",
+            "21:30"
+          ]
+        },
+        {
+          "cinema": "cineplex-imax",
+          "lang": "VF",
+          "format": "IMAX",
+          "times": [
+            "18:15"
+          ]
+        }
+      ]
+    },
     {
       "title": "Les aventuriers voyageurs: Danemark et les Îles Féroé",
       "original": "Les aventuriers voyageurs: Danemark et les Îles Féroé",
